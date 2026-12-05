@@ -1,0 +1,145 @@
+{
+  "pulled_at": "2026-12-05T06:47:00-05:00",
+  "klaviyo": {
+    "list_id": "QW44K9",
+    "list_name": "Early Access - Lander",
+    "metric_id": "XirFqY",
+    "profile_count": 548,
+    "first_bucket": "2026-09-13",
+    "last_bucket": "2026-12-05",
+    "counts": [0,1,0,1,0,0,0,0,1,0,0,3,1,0,2,0,1,0,1,1,3,0,0,0,0,1,1,2,0,3,4,10,6,2,0,0,1,1,1,2,0,0,0,2,1,0,0,2,0,2,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,2,1,1,1,0]
+  },
+  "metricool": {
+    "instagram": {
+      "evolution": {
+        "columns": ["followers", "views", "posts", "date"],
+        "rows": [["4730.0","1303.0","7.0","20261021"],["4735.0","3987.0","3.0","20261022"],["4736.0","2433.0","3.0","20261023"],["4746.0","2891.0","2.0","20261024"],["4762.0","2254.0","2.0","20261101"],["4752.0","584.0","1.0","20261025"],["4764.0","545.0","1.0","20261102"],["4753.0","660.0","2.0","20261026"],["4768.0","1575.0","1.0","20261103"],["4753.0","1468.0","2.0","20261027"],["4766.0","905.0",null,"20261104"],["4666.0","547.0","2.0","20260930"],["4751.0","1515.0",null,"20261028"],[null,"400.0","1.0","20261105"],["4747.0","2305.0","3.0","20261029"],[null,"91.0",null,"20261106"],[null,"30.0",null,"20261107"],["4764.0","23.0",null,"20261108"],["4761.0","33.0",null,"20261109"],["4751.0","2095.0","3.0","20261030"],["4759.0","1068.0",null,"20261031"],["4666.0","1132.0","2.0","20260929"],["4668.0","2407.0","2.0","20260928"],["4671.0","5408.0","4.0","20260927"],["4730.0","685.0","1.0","20261020"],["4664.0","736.0","1.0","20260926"],["4674.0","1591.0",null,"20261010"],["4664.0","918.0",null,"20260925"],["4674.0","110.0",null,"20261011"],["4664.0","6250.0","4.0","20260924"],["4675.0","1407.0","4.0","20261012"],["4647.0","251.0",null,"20260923"],["4675.0","2980.0","5.0","20261013"],[null,"994.0","1.0","20260922"],["4699.0","5970.0","6.0","20261014"],[null,"999.0","2.0","20260921"],["4727.0","3977.0","3.0","20261015"],[null,"83.0",null,"20260920"],["4729.0","2660.0","3.0","20261016"],["4732.0","938.0","1.0","20261017"],["4730.0","362.0","1.0","20261018"],["4731.0","1109.0","5.0","20261019"],[null,"72.0",null,"20260919"],[null,"135.0",null,"20260918"],[null,"324.0",null,"20260917"],[null,"2365.0","1.0","20260916"],["4766.0","231.0","1.0","20261130"],[null,"1352.0","2.0","20260915"],["4756.0","2423.0","2.0","20261120"],[null,"2269.0","1.0","20260914"],["4756.0","3227.0","2.0","20261121"],["4665.0","1919.0","7.0","20261001"],["4757.0","3780.0","2.0","20261122"],["4668.0","3185.0","5.0","20261002"],["4763.0","2852.0","3.0","20261123"],["4668.0","591.0",null,"20261003"],["4765.0","3604.0","3.0","20261124"],["4768.0","251.0","1.0","20261201"],["4670.0","1610.0","2.0","20261004"],["4762.0","3044.0","3.0","20261125"],["4764.0","348.0","1.0","20261202"],["4668.0","1687.0","2.0","20261005"],["4761.0","3389.0","3.0","20261126"],["4763.0","216.0","1.0","20261203"],["4668.0","6047.0","4.0","20261006"],["4767.0","2147.0","3.0","20261127"],["4763.0","187.0","1.0","20261204"],["4675.0","6559.0","6.0","20261007"],["4766.0","1854.0","2.0","20261128"],["4674.0","1331.0","2.0","20261008"],["4767.0","2324.0","2.0","20261129"],["4672.0","891.0","1.0","20261009"],["4761.0","27.0",null,"20261110"],["4762.0","10.0",null,"20261111"],["4757.0","179.0","1.0","20261112"],["4757.0","434.0","1.0","20261113"],["4758.0","1159.0","2.0","20261114"],["4756.0","1022.0","2.0","20261115"],["4758.0","2757.0","2.0","20261116"],["4761.0","1694.0","2.0","20261117"],["4761.0","995.0","2.0","20261118"],["4758.0","798.0","2.0","20261119"]]
+      },
+      "posts": {
+        "columns": ["published", "caption_prefix", "views", "likes", "comments", "url"],
+        "rows": [
+          ["20261204233250","Here's where KYVO fits before a round. Two products in development: Energy Gummies and Focus Gummies.","135","3","0","https://www.instagram.com/reel/Dgi5ARihX3p/"],
+          ["20261203233356","Golf isn't my job. I still care how I play. I'm a dad with a day job, building KYVO after hours.","158","2","0","https://www.instagram.com/reel/DggUV5jiyO5/"],
+          ["20261202233146","I said the Serious Casual Golfer starts thinking about Saturday's round on Tuesday.","347","7","1","https://www.instagram.com/reel/DgdvYb1A_7C/"],
+          ["20261201233435","Three things I've learned from the people who follow this page. Nobody has a plan.","238","5","0","https://www.instagram.com/reel/DgbK4EjpEII/"],
+          ["20261130233310","The honest answer to \"why gummies\" starts in the parking lot. Nobody needs another tub","190","1","0","https://www.instagram.com/reel/DgYl9Gggbs8/"],
+          ["20261129233153","Unpopular opinion: your handicap is the least interesting thing about you.","2028","25","0","https://www.instagram.com/reel/DgWBAdopDp2/"],
+          ["20261128233230","The round doesn't start on the first tee. It starts with the sleep you got.","1727","46","0","https://www.instagram.com/reel/DgTcPOzh-XU/"],
+          ["20261128153120","If KYVO showed up in your feed and you'd never heard of it, what would you want to know?","169","3","0","https://www.instagram.com/reel/DgSlOVJgTaz/"],
+          ["20261127233153","The more I build KYVO, the clearer it gets. The competition isn't another supplement brand.","190","4","0","https://www.instagram.com/reel/DgQ3bCTRAFp/"],
+          ["20261127203220","Handshake on 18. Then the car, not started yet. Clubs mentally listed on eBay.","1774","46","0","https://www.instagram.com/reel/DgQi1wlhGuk/"],
+          ["20261127153156","Why gummies? Portable is one reason. My sweet tooth is another. The real one: the golfer","195","2","0","https://www.instagram.com/reel/DgQAcVHBjlu/"],
+          ["20261126233318","Five minutes on the putting green. A stretch. Catching up with the friend you haven't seen","304","3","0","https://www.instagram.com/reel/DgOSxDOCIVb/"],
+          ["20261126203112","Want to be part of KYVO from the beginning? We're developing Energy Gummies and Focus Gummies","195","4","0","https://www.instagram.com/reel/DgN99FlxRa-/"],
+          ["20261126153248","The old putter isn't retired. It's waiting for an opening. Follow KYVO for golf logic","1801","49","0","https://www.instagram.com/reel/DgNbwAGAaEM/"],
+          ["20261125233243","Same coffee. Same gas station stop. Same lucky ball marker. Same \"I should have stretched\"","423","17","1","https://www.instagram.com/reel/DgLt7MsTjMB/"],
+          ["20261125203152","A score recap takes five seconds. The seven-iron on twelve requires context.","1718","39","0","https://www.instagram.com/reel/DgLZO6VNGzq/"],
+          ["20261125153246","Three in a row. Unless the third one wasn't convincing. Then apparently we're still here.","1191","22","0","https://www.instagram.com/reel/DgK28ygBe7w/"],
+          ["20261124233357","Comment CLUBHOUSE we will send you the link to join our email list for first access","1535","40","0","https://www.instagram.com/reel/DgJJQmADQ0A/"],
+          ["20261124203128","The first tee can be awkward. So can checking the tee sheet all morning after deciding","1810","39","0","https://www.instagram.com/reel/DgI0XQcD9nr/"],
+          ["20261124153208","Serious about the game. Working with the time you've got. That's the golfer behind KYVO.","202","1","0","https://www.instagram.com/reel/DgISHqLFs-w/"],
+          ["20261123233251","Comment CLUBHOUSE we will send you the link to join our email list for first access","1539","27","0","https://www.instagram.com/reel/DgGkWkiEtbt/"],
+          ["20261123203140","Happy to be out there. Still annoyed about that putt. Both can fit in the same round.","982","22","0","https://www.instagram.com/reel/DgGPnwGjy0A/"],
+          ["20261123153153","Caring about your game and being good company can exist in the same round.","1325","23","2","https://www.instagram.com/reel/DgFtQcVFfwl/"],
+          ["20261122203209","A familiar hole can interrupt a perfectly good conversation. You remember the last visit,","1775","26","2","https://www.instagram.com/reel/DgDq2d5D3tS/"],
+          ["20261122153149","A warm-up can become a very ambitious project after one disappointing ball. Suddenly","1748","32","2","https://www.instagram.com/reel/DgDIczmjaAL/"]
+        ]
+      }
+    },
+    "tiktok": {
+      "evolution": {
+        "columns": ["followers", "date"],
+        "rows": [["86.0","20261204"],["0.0","20261127"],["0.0","20261126"],["58.0","20261201"],["80.0","20261203"],["72.0","20261202"],["16.0","20261129"],["4.0","20261128"],["30.0","20261130"]]
+      },
+      "evolution_2": {
+        "columns": ["posts", "views", "date"],
+        "rows": [["5.0","890.0","20261203"],["5.0","1063.0","20261204"],["5.0","605.0","20261201"],["5.0","6402.0","20261202"],["6.0","2404.0","20261130"],["1.0","221.0","20261205"],["4.0","892.0","20261128"],["5.0","1360.0","20261129"]]
+      },
+      "posts": {
+        "columns": ["published", "caption_prefix", "views", "likes", "comments", "url"],
+        "rows": [
+          ["20261205010244","A familiar hole can interrupt a perfectly good conversation. You remember the last visit,","221","7","1","https://www.tiktok.com/@kyvoperformance/video/7715619084645305631"],
+          ["20261204230229","The round ends on 18. The conversation doesn't end until the parking lot. That's a group","251","9","0","https://www.tiktok.com/@kyvoperformance/video/7715588098356301086"],
+          ["20261204210240","You know plenty about their golf game. Do you know exactly what your golf buddy does for work?","268","3","0","https://www.tiktok.com/@kyvoperformance/video/7715557235010669855"],
+          ["20261204170958","A warm-up can become a very ambitious project after one disappointing ball. Suddenly","161","5","0","https://www.tiktok.com/@kyvoperformance/video/7715497273827822879"],
+          ["20261204150335","The scorecard records the whole round. Your memory keeps one swing in much higher resolution.","129","4","0","https://www.tiktok.com/@kyvoperformance/video/7715464697746705695"],
+          ["20261204010501","\"Anywhere works.\" Then four different ideas of where. Distance, price, availability.","254","2","0","https://www.tiktok.com/@kyvoperformance/video/7715248596936838430"],
+          ["20261203230245","The new sleeve travels to every round. The scuffed ball does all the work. There's always","209","3","0","https://www.tiktok.com/@kyvoperformance/video/7715217086703783198"],
+          ["20261203210249","A tee time turns the forecast into a negotiation. Two apps say rain, one shows a tiny patch","165","1","0","https://www.tiktok.com/@kyvoperformance/video/7715186185466940702"],
+          ["20261203170553","Why two products? Room for your own routine. Energy Gummies and Focus Gummies are in development,","135","2","0","https://www.tiktok.com/@kyvoperformance/video/7715125129813970207"],
+          ["20261203150744","There's a small gap between parking the car and actually arriving. Shoes on, bag out,","203","2","0","https://www.tiktok.com/@kyvoperformance/video/7715094684225359135"],
+          ["20261203010206","Honest answer to the question I get the most. It's not for sale yet, and I'd rather tell you","178","0","0","https://www.tiktok.com/@kyvoperformance/video/7714876751213546783"],
+          ["20261202230240","Some groups have a snack guy. Some snack guys cover every group they're in. Not a punchline.","236","11","2","https://www.tiktok.com/@kyvoperformance/video/7714845966364413215"],
+          ["20261202210211","Hot dog, beer, Red Bull, nothing? The turn is a real part of the round and most of us","204","5","0","https://www.tiktok.com/@kyvoperformance/video/7714814899410455839"],
+          ["20261202170519","A follower called this out and I felt personally attacked. The satellite map, the zoom,","290","12","1","https://www.tiktok.com/@kyvoperformance/video/7714753813500022030"],
+          ["20261202150406","I keep noticing the same thing on the course and at my desk. The start is easy.","208","2","0","https://www.tiktok.com/@kyvoperformance/video/7714722645874445581"],
+          ["20261202010237","Every round has a story and I don't want any of them. Just the number from your last 18.","5464","70","278","https://www.tiktok.com/@kyvoperformance/video/7714505815570369805"],
+          ["20261201230345","\"What about the in-the-middle ladies?\" That question sat unanswered in my comments","225","4","2","https://www.tiktok.com/@kyvoperformance/video/7714475181875416350"],
+          ["20261201210232","Post-round, parking lot, phone already out. Some of you have the next tee time booked","27","0","0","https://www.tiktok.com/@kyvoperformance/video/7714443940631530782"],
+          ["20261201170701","\"It's my version of church.\" One comment said it better than I ever could. Some of us","17","1","0","https://www.tiktok.com/@kyvoperformance/video/7714383244367596831"],
+          ["20261201151121","The real pre-round routine beats anything a brand would invent. Uncrustables.","138","1","1","https://www.tiktok.com/@kyvoperformance/video/7714353441828556062"],
+          ["20261201010321","Every group has one person who actually books the tee time. Everyone else replies","198","1","0","https://www.tiktok.com/@kyvoperformance/video/7714134913397689613"],
+          ["20261130230315","Present tense, because I'm still doing it. Pre-workout was made for the gym. Golf asks","15","0","0","https://www.tiktok.com/@kyvoperformance/video/7714103976081329439"],
+          ["20261130210521","I STOPPED COUNTING DAYS","108","1","0","https://www.tiktok.com/@kyvoperformance/video/7714073588386712863"],
+          ["20261130210349","Nobody builds for the golfer in the middle. A job, a family, a public-course tee time,","1510","51","2","https://www.tiktok.com/@kyvoperformance/video/7714073192796589343"],
+          ["20261130170920","\"Okay, but what is it?\" Fair question, and it sat in my comments too long. Two products","145","3","0","https://www.tiktok.com/@kyvoperformance/video/7714012749637979423"],
+          ["20261130150501","The tee sheet opens at 7pm. Some of you have a standing alarm for it. Some of you","172","0","0","https://www.tiktok.com/@kyvoperformance/video/7713980712944241950"],
+          ["20261130010315","You're not lazy. You're unprepared, and so are most of us. You made time to play","454","20","0","https://www.tiktok.com/@kyvoperformance/video/7713763785361722638"],
+          ["20261129230359","You don't need another golf tip. Most of us have plenty of swing thoughts and no real plan","241","5","0","https://www.tiktok.com/@kyvoperformance/video/7713733039783726366"],
+          ["20261129210308","I'm building KYVO in the margins. Before work, after work, around family, one decision","199","1","0","https://www.tiktok.com/@kyvoperformance/video/7713701893289037086"],
+          ["20261129170954","Why follow a supplement brand that doesn't have a product yet? Fair question.","314","6","2","https://www.tiktok.com/@kyvoperformance/video/7713641762220264717"],
+          ["20261129150606","The round starts before the first swing. The drive over, the parking lot, the few minutes","451","23","3","https://www.tiktok.com/@kyvoperformance/video/7713609585059302686"],
+          ["20261129010258","The hardest thing for KYVO to compete with is \"I've always done this.\" Same coffee stop.","155","1","2","https://www.tiktok.com/@kyvoperformance/video/7713392636282817823"],
+          ["20261128230343","Most golfers don't have a pre-round ritual. They have a parking lot scramble. Shoes on.","176","3","0","https://www.tiktok.com/@kyvoperformance/video/7713361903052918046"],
+          ["20261128210406","A job, a family, a full calendar, and a tee time you've been thinking about all week.","229","11","0","https://www.tiktok.com/@kyvoperformance/video/7713331089472818462"],
+          ["20261128170819","Most of us plan the round all week and wing the hour before it. KYVO is being built","243","6","0","https://www.tiktok.com/@kyvoperformance/video/7713270312099400991"],
+          ["20261128150530","Not pre-workout. Pre-round. I'm building KYVO for the Serious Casual Golfer who wants","244","6","0","https://www.tiktok.com/@kyvoperformance/video/7713238632307428638"]
+        ]
+      }
+    },
+    "facebook": {
+      "evolution": {
+        "columns": ["followers", "views", "posts", "date"],
+        "rows": [["1579.0","5.0",null,"20261110"],["1579.0","3.0",null,"20261111"],["1579.0","5.0","1.0","20261112"],["1579.0","3.0",null,"20261113"],["1579.0","3.0",null,"20261114"],["1579.0","0.0",null,"20261115"],["1579.0","241.0","1.0","20261116"],["1579.0","494.0","2.0","20261117"],["1580.0","468.0","2.0","20261118"],["1580.0","1752.0","2.0","20261119"],["1584.0","892.0","6.0","20261021"],["1583.0","865.0","4.0","20261022"],["1584.0","17.0",null,"20260919"],["1583.0","615.0","2.0","20261023"],["1584.0","45.0",null,"20260918"],["1581.0","310.0","2.0","20261024"],["1584.0","87.0",null,"20260917"],["1581.0","271.0","2.0","20261101"],["1584.0","592.0","2.0","20260916"],["1581.0","25.0",null,"20261025"],["1595.0","780.0","3.0","20261130"],["1580.0","239.0","1.0","20261102"],["1581.0","272.0","2.0","20261026"],["1579.0","281.0","1.0","20261103"],["1581.0","253.0","2.0","20261027"],["1580.0","44.0",null,"20261104"],["1584.0","26.0","1.0","20260930"],["1580.0","491.0","2.0","20261028"],["1580.0","268.0","1.0","20261105"],["1579.0","328.0","1.0","20261029"],["1584.0","734.0","2.0","20260915"],["1580.0","16.0",null,"20261106"],["1580.0","10.0",null,"20261107"],["1582.0","1419.0","2.0","20261120"],["1583.0","1353.0","6.0","20261007"],["1580.0","4.0",null,"20261108"],["1583.0","407.0","1.0","20260914"],["1595.0","771.0","3.0","20261128"],["1580.0","7.0",null,"20261109"],["1579.0","808.0","3.0","20261030"],["1582.0","643.0","2.0","20261121"],["1582.0","277.0","2.0","20261008"],["1581.0","27.0",null,"20261031"],["1584.0","894.0","8.0","20261001"],["1595.0","803.0","4.0","20261129"],["1584.0","461.0","2.0","20260929"],["1582.0","1453.0","2.0","20261122"],["1582.0","29.0","1.0","20261009"],["1584.0","586.0","2.0","20260928"],["1584.0","600.0","3.0","20260927"],["1584.0","50.0",null,"20261003"],["1584.0","856.0","4.0","20261002"],["1583.0","329.0","2.0","20261020"],["1589.0","11273.0","3.0","20261124"],["1584.0","6838.0","3.0","20261123"],["1598.0","1935.0","2.0","20261201"],["1584.0","220.0","1.0","20261018"],["1584.0","260.0","1.0","20261004"],["1583.0","586.0","4.0","20261019"],["1589.0","746.0","3.0","20261125"],["1598.0","251.0","1.0","20261202"],["1586.0","257.0","1.0","20260922"],["1584.0","319.0","2.0","20261005"],["1584.0","1009.0","4.0","20261014"],["1593.0","5445.0","3.0","20261126"],["1585.0","379.0","3.0","20260926"],["1585.0","519.0","2.0","20260921"],["1598.0","743.0","2.0","20261203"],["1585.0","1065.0","4.0","20261015"],["1582.0","26.0",null,"20261010"],["1583.0","1473.0","4.0","20261006"],["1584.0","17.0",null,"20260920"],["1585.0","57.0",null,"20260925"],["1594.0","1054.0","3.0","20261127"],["1582.0","15.0",null,"20261011"],["1585.0","716.0","3.0","20261016"],["1598.0","1118.0","2.0","20261204"],["1585.0","349.0","2.0","20260924"],["1585.0","44.0",null,"20261017"],["1582.0","615.0","4.0","20261012"],["1585.0","21.0",null,"20260923"],["1582.0","973.0","5.0","20261013"]]
+      },
+      "posts": {
+        "columns": ["published", "caption_prefix", "views", "likes", "url"],
+        "rows": [
+          ["20261204233244","Here's where KYVO fits before a round. Two products in development: Energy Gummies and Focus Gummies.","234","0","https://www.facebook.com/reel/3202782086719780/"],
+          ["20261204233035","Here's where KYVO fits before a round. Two products in development: Energy Gummies and Focus Gummies.","232","0","https://www.facebook.com/reel/1712752810196770/"],
+          ["20261203233348","Golf isn't my job. I still care how I play. I'm a dad with a day job, building KYVO after hours.","1011","3","https://www.facebook.com/reel/2990685091288467/"],
+          ["20261203233040","Golf isn't my job. I still care how I play. I'm a dad with a day job, building KYVO after hours.","191","1","https://www.facebook.com/reel/1679556207268183/"],
+          ["20261202233037","I said the Serious Casual Golfer starts thinking about Saturday's round on Tuesday.","202","3","https://www.facebook.com/reel/1151080767710052/"],
+          ["20261201233038","Three things I've learned from the people who follow this page. Nobody has a plan.","258","0","https://www.facebook.com/reel/2410928406405016/"],
+          ["20261201153118","Comment CLUBHOUSE we will send you the link to join our email list for first access","202","0","https://www.facebook.com/reel/29964156719939011/"],
+          ["20261130233039","The honest answer to \"why gummies\" starts in the parking lot. Nobody needs another tub","448","2","https://www.facebook.com/reel/1791752535236556/"],
+          ["20261130203038","Comment CLUBHOUSE we will send you the link to join our email list for first access","1362","15","https://www.facebook.com/reel/3070559049944257/"],
+          ["20261130153149","Comment CLUBHOUSE we will send you the link to join our email list for first access","238","0","https://www.facebook.com/reel/1833155254600793/"],
+          ["20261129233037","Unpopular opinion: your handicap is the least interesting thing about you.","228","0","https://www.facebook.com/reel/1594533410407894/"],
+          ["20261129203047","Want to be part of KYVO from the beginning? We're developing Energy Gummies and Focus Gummies","215","0","https://www.facebook.com/reel/1685532959861122/"],
+          ["20261129153042","The old putter isn't retired. It's waiting for an opening. Follow KYVO for golf logic","273","1","https://www.facebook.com/reel/1158134166573215/"],
+          ["20261128233037","The round doesn't start on the first tee. It starts with the sleep you got.","268","1","https://www.facebook.com/reel/1031275430028976/"],
+          ["20261128203035","A score recap takes five seconds. The seven-iron on twelve requires context.","214","1","https://www.facebook.com/reel/1177563451416598/"],
+          ["20261128153117","Three in a row. Unless the third one wasn't convincing. Then apparently we're still here.","224","2","https://www.facebook.com/reel/2100652547246247/"],
+          ["20261127233041","The more I build KYVO, the clearer it gets. The competition isn't another supplement brand.","223","0","https://www.facebook.com/reel/2975582106139697/"],
+          ["20261127203038","The first tee can be awkward. So can checking the tee sheet all morning after deciding","259","3","https://www.facebook.com/reel/29771818595786940/"],
+          ["20261127153135","Serious about the game. Working with the time you've got. That's the golfer behind KYVO.","208","1","https://www.facebook.com/reel/1471283081875845/"],
+          ["20261126233041","Five minutes on the putting green. A stretch. Catching up with the friend you haven't seen","224","0","https://www.facebook.com/reel/1523184726530852/"],
+          ["20261126203109","Happy to be out there. Still annoyed about that putt. Both can fit in the same round.","223","0","https://www.facebook.com/reel/2225384788046449/"],
+          ["20261126153051","Caring about your game and being good company can exist in the same round.","4810","19","https://www.facebook.com/reel/4593526860902390/"],
+          ["20261125233047","Same coffee. Same gas station stop. Same lucky ball marker. Same \"I should have stretched\"","216","1","https://www.facebook.com/reel/1127823483582674/"],
+          ["20261125203039","A familiar hole can interrupt a perfectly good conversation. You remember the last visit,","204","1","https://www.facebook.com/reel/2149187755988437/"],
+          ["20261125153140","A warm-up can become a very ambitious project after one disappointing ball. Suddenly","200","1","https://www.facebook.com/reel/1515947594014205/"],
+          ["20261124233123","Comment CLUBHOUSE we will send you the link to join our email list for first access","222","0","https://www.facebook.com/reel/1480820697534260/"],
+          ["20261124203117","The scorecard records the whole round. Your memory sometimes keeps one swing in much higher resolution.","439","1","https://www.facebook.com/reel/1598857152045400/"],
+          ["20261124153048","A group can agree completely about wanting to play and still have four different ideas of where.","5064","12","https://www.facebook.com/reel/1098597076549943/"],
+          ["20261123233048","Comment CLUBHOUSE we will send you the link to join our email list for first access","5416","19","https://www.facebook.com/reel/2176498702983905/"],
+          ["20261123203107","The new sleeve travels to every round. The scuffed ball does all the work.","5082","11","https://www.facebook.com/reel/1801481530930657/"],
+          ["20261123153143","A tee time turns the forecast into a negotiation. Two apps say rain, one shows a tiny patch","292","1","https://www.facebook.com/reel/1461892188683055/"],
+          ["20261122203037","Two products, with room for your own routine. Energy Gummies and Focus Gummies are in development,","212","0","https://www.facebook.com/reel/1451540583159393/"],
+          ["20261122153042","\"There is a small gap between parking the car and actually arriving. Shoes on, bag out,","1119","5","https://www.facebook.com/reel/1615110323153316/"]
+        ]
+      }
+    }
+  }
+}
