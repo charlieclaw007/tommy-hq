@@ -85,6 +85,7 @@ function merge(pullPath) {
     k.counts.forEach((c, i) => {
       if (i === 0) return;
       const day = addDays(k.first_bucket, i);
+      if (day > pulledDay) return; // the filter runs past today; a future bucket is not a real zero
       if (!(day in store.clubhouse.new_by_day)) added.days++;
       store.clubhouse.new_by_day[day] = c;
     });
@@ -114,7 +115,7 @@ function merge(pullPath) {
           if (!(o.url in target.posts)) added.posts++;
           target.posts[o.url] = {
             published: `${compact(o.published)}T${o.published.slice(8, 10)}:${o.published.slice(10, 12)}:${o.published.slice(12, 14)}`,
-            caption_prefix: o.caption_prefix,
+            caption_prefix: o.caption_prefix || target.posts[o.url]?.caption_prefix || '',
             views: num(o.views), likes: num(o.likes), comments: num(o.comments),
             url: o.url, fetched_at: pull.pulled_at,
           };
