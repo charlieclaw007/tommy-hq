@@ -35,7 +35,7 @@
   "connected_on": {
    "tiktok": "2026-11-27"
   },
-  "as_of": "2026-12-13T08:42:00-05:00",
+  "as_of": "2026-12-15T22:11:00-05:00",
   "runs": [
    {
     "pulled_at": "2026-12-05T06:47:00-05:00",
@@ -48,6 +48,10 @@
    {
     "pulled_at": "2026-12-13T08:42:00-05:00",
     "file": "data/kyvo_pulls/2026-12-13.json"
+   },
+   {
+    "pulled_at": "2026-12-15T22:11:00-05:00",
+    "file": "data/kyvo_pulls/2026-12-15.json"
    }
   ]
  },
@@ -55,7 +59,8 @@
   "total_snapshots": {
    "2026-12-05": 548,
    "2026-12-10": 556,
-   "2026-12-13": 564
+   "2026-12-13": 564,
+   "2026-12-15": 575
   },
   "new_by_day": {
    "2026-09-14": 1,
@@ -148,7 +153,9 @@
    "2026-12-10": 6,
    "2026-12-11": 1,
    "2026-12-12": 1,
-   "2026-12-13": 1
+   "2026-12-13": 2,
+   "2026-12-14": 6,
+   "2026-12-15": 4
   }
  },
  "platforms": {
@@ -571,46 +578,59 @@
     },
     "2026-12-12": {
      "followers": 4784,
-     "views": 689,
+     "views": 753,
      "posts": 3
+    },
+    "2026-12-13": {
+     "followers": 4787,
+     "views": 1353,
+     "posts": 3
+    },
+    "2026-12-14": {
+     "followers": 4802,
+     "views": 4152,
+     "posts": 4
+    },
+    "2026-12-15": {
+     "posts": 2
     }
    },
    "posts": {
     "https://www.instagram.com/reel/Dgi5ARihX3p/": {
      "published": "2026-12-04T23:32:50",
-     "caption_prefix": "Here's where KYVO fits before a round. Two products in development: Energy Gummies and Focus Gummies.",
-     "views": 170,
+     "caption_prefix": "Here's where KYVO fits before a round. Two products in development: Energy Gummies and Focus Gummies. A",
+     "views": 172,
      "likes": 3,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dgi5ARihX3p/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DggUV5jiyO5/": {
      "published": "2026-12-03T23:33:56",
-     "caption_prefix": "Golf isn't my job. I still care how I play. I'm a dad with a day job, building KYVO after hours.",
-     "views": 170,
+     "caption_prefix": "Golf isn't my job. I still care how I play. I'm a dad with a day job, building KYVO after hours. I love being",
+     "views": 176,
      "likes": 2,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DggUV5jiyO5/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgdvYb1A_7C/": {
      "published": "2026-12-02T23:31:46",
-     "caption_prefix": "I said the Serious Casual Golfer starts thinking about Saturday's round on Tuesday.",
-     "views": 366,
+     "caption_prefix": "I said the Serious Casual Golfer starts thinking about Saturday's round on Tuesday. You said that was too",
+     "views": 368,
      "likes": 8,
      "comments": 1,
      "url": "https://www.instagram.com/reel/DgdvYb1A_7C/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgbK4EjpEII/": {
      "published": "2026-12-01T23:34:35",
-     "caption_prefix": "Three things I've learned from the people who follow this page. Nobody has a plan.",
-     "views": 250,
+     "caption_prefix": "Three things I've learned from the people who follow this page. Nobody has a plan. You have a pre-round menu:",
+     "views": 254,
      "likes": 5,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgbK4EjpEII/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgYl9Gggbs8/": {
      "published": "2026-11-30T23:33:10",
@@ -803,246 +823,318 @@
     },
     "https://www.instagram.com/reel/DgvcaEwNGj7/": {
      "published": "2026-12-09T20:32:43",
-     "caption_prefix": "Caring about your game and having a full life aren't opposites. That's the whole idea behind KYVO.",
-     "views": 184,
+     "caption_prefix": "Caring about your game and having a full life aren't opposites. That's the whole idea behind KYVO. Comment",
+     "views": 188,
      "likes": 4,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgvcaEwNGj7/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgvcWUDPy9p/": {
      "published": "2026-12-09T20:31:56",
-     "caption_prefix": "You think about golf more than you play it. So do I. KYVO is being built for that golfer.",
+     "caption_prefix": "You think about golf more than you play it. So do I. KYVO is being built for that golfer. Follow KYVO if",
      "views": 1219,
      "likes": 15,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgvcWUDPy9p/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgvcTuCSQwp/": {
      "published": "2026-12-09T20:31:44",
-     "caption_prefix": "New here? I'm Thomas James, and I'm building KYVO for the Serious Casual Golfer.",
+     "caption_prefix": "New here? I'm Thomas James, and I'm building KYVO for the Serious Casual Golfer. Energy Gummies and Focus",
      "views": 1563,
      "likes": 53,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgvcTuCSQwp/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgvcTmzAOLz/": {
      "published": "2026-12-09T20:31:26",
-     "caption_prefix": "Somebody says Saturday and you already know you're in. I'm building KYVO for that golfer.",
+     "caption_prefix": "Somebody says Saturday and you already know you're in. I'm building KYVO for that golfer. Follow KYVO if",
      "views": 187,
      "likes": 3,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgvcTmzAOLz/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgvcT4eIlk1/": {
      "published": "2026-12-09T20:31:25",
-     "caption_prefix": "Not on tour. Not playing five times a week. When there's a tee time, everything else waits.",
+     "caption_prefix": "Not on tour. Not playing five times a week. When there's a tee time, everything else waits. That's a Serious",
      "views": 156,
      "likes": 0,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgvcT4eIlk1/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgvcTs_MSST/": {
      "published": "2026-12-09T20:31:25",
-     "caption_prefix": "Work Monday. Tee time Saturday. Thinking about it all week. That's who KYVO is for.",
-     "views": 1979,
+     "caption_prefix": "Work Monday. Tee time Saturday. Thinking about it all week. That's who KYVO is for. Follow KYVO if that's you.",
+     "views": 1980,
      "likes": 42,
      "comments": 3,
      "url": "https://www.instagram.com/reel/DgvcTs_MSST/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgvXvwWB66G/": {
      "published": "2026-12-09T19:55:33",
-     "caption_prefix": "We are getting close. Final samples are here. First production run is a couple weeks away.",
-     "views": 321,
+     "caption_prefix": "We are getting close. Final samples are here. First production run is a couple weeks away. I need your help",
+     "views": 333,
      "likes": 5,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgvXvwWB66G/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dgu6KVZh8Zy/": {
      "published": "2026-12-09T15:33:49",
-     "caption_prefix": "It's not for sale yet, and I'd rather tell you that than fake a launch date.",
-     "views": 165,
+     "caption_prefix": "It's not for sale yet, and I'd rather tell you that than fake a launch date. When it's ready, Clubhouse",
+     "views": 167,
      "likes": 3,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dgu6KVZh8Zy/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgtMKFvufR-/": {
      "published": "2026-12-08T23:32:17",
-     "caption_prefix": "\"We need a fourth.\" You open the calendar. You check Google Maps. 35 minutes there,",
-     "views": 217,
+     "caption_prefix": "\"We need a fourth.\" You open the calendar. You check Google Maps. 35 minutes there, four and a half hours, 35",
+     "views": 221,
      "likes": 2,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgtMKFvufR-/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgqnX4zBeOs/": {
      "published": "2026-12-07T23:32:12",
-     "caption_prefix": "It's only Thursday. You've checked the weather app a few times already and your tee time",
-     "views": 185,
+     "caption_prefix": "It's only Thursday. You've checked the weather app a few times already and your tee time isn't until",
+     "views": 191,
      "likes": 3,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgqnX4zBeOs/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgoCkqTPe_V/": {
      "published": "2026-12-06T23:32:08",
-     "caption_prefix": "Work bag in the back seat. Clubs in the trunk. A tee time that only happens if work ends on time.",
-     "views": 225,
+     "caption_prefix": "Work bag in the back seat. Clubs in the trunk. A tee time that only happens if work ends on time. That's the",
+     "views": 228,
      "likes": 2,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgoCkqTPe_V/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dgld3kTy29Y/": {
      "published": "2026-12-05T23:32:34",
-     "caption_prefix": "You can take golf seriously and not be great at it. You can want to play well and still laugh",
-     "views": 271,
+     "caption_prefix": "You can take golf seriously and not be great at it. You can want to play well and still laugh at your worst",
+     "views": 278,
      "likes": 5,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dgld3kTy29Y/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dg3KxcJQsZm/": {
      "published": "2026-12-12T20:32:34",
-     "caption_prefix": "You don't have to play golf for a living to care how you play. I'm building KYVO for the golfer",
-     "views": 207,
-     "likes": 6,
-     "comments": 0,
+     "caption_prefix": "You don't have to play golf for a living to care how you play. I'm building KYVO for the golfer who fits the",
+     "views": 382,
+     "likes": 9,
+     "comments": 2,
      "url": "https://www.instagram.com/reel/Dg3KxcJQsZm/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dg2odB3OPJg/": {
      "published": "2026-12-12T15:32:29",
-     "caption_prefix": "Golf is a small part of your calendar and a big part of your head. That's the golfer",
-     "views": 226,
+     "caption_prefix": "Golf is a small part of your calendar and a big part of your head. That's the golfer I'm building KYVO for.",
+     "views": 272,
      "likes": 4,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg2odB3OPJg/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dg0mAMFSxRq/": {
      "published": "2026-12-11T20:32:18",
-     "caption_prefix": "The Clubhouse is where KYVO gets built. Members have already voted on flavors and packaging.",
-     "views": 221,
+     "caption_prefix": "The Clubhouse is where KYVO gets built. Members have already voted on flavors and packaging. The founding",
+     "views": 238,
      "likes": 5,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg0mAMFSxRq/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dg0l6HPypcI/": {
      "published": "2026-12-11T20:31:58",
-     "caption_prefix": "You booked the early tee time when you could have slept in. I'm building KYVO for golfers like that.",
-     "views": 175,
+     "caption_prefix": "You booked the early tee time when you could have slept in. I'm building KYVO for golfers like that. Follow",
+     "views": 177,
      "likes": 1,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg0l6HPypcI/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dg0l59whLc0/": {
      "published": "2026-12-11T20:31:43",
-     "caption_prefix": "Your handicap doesn't decide how much you love golf. KYVO is being built for golfers who care,",
-     "views": 196,
-     "likes": 5,
+     "caption_prefix": "Your handicap doesn't decide how much you love golf. KYVO is being built for golfers who care, whatever the",
+     "views": 197,
+     "likes": 6,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg0l59whLc0/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dg0l6bthH2z/": {
      "published": "2026-12-11T20:31:42",
-     "caption_prefix": "Golf isn't your job. You still care how you play. That's who KYVO is being built for.",
+     "caption_prefix": "Golf isn't your job. You still care how you play. That's who KYVO is being built for. Follow along.",
      "views": 183,
      "likes": 2,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg0l6bthH2z/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dg0l5gKhCeQ/": {
      "published": "2026-12-11T20:31:27",
-     "caption_prefix": "Send this to the golfer in your group who cares the most. KYVO is being built for them.",
-     "views": 1775,
+     "caption_prefix": "Send this to the golfer in your group who cares the most. KYVO is being built for them. Follow along.",
+     "views": 1778,
      "likes": 10,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg0l5gKhCeQ/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dg0Dw1ROn3X/": {
      "published": "2026-12-11T15:33:36",
-     "caption_prefix": "Most golfers have a pre-round. It just happened by accident. KYVO is being built to make",
-     "views": 188,
+     "caption_prefix": "Most golfers have a pre-round. It just happened by accident. KYVO is being built to make that part a little",
+     "views": 195,
      "likes": 3,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg0Dw1ROn3X/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgyBNlHzyDy/": {
      "published": "2026-12-10T20:32:28",
-     "caption_prefix": "Golf has to fit around a real life. You still take it seriously. I'm building KYVO for you.",
-     "views": 1374,
+     "caption_prefix": "Golf has to fit around a real life. You still take it seriously. I'm building KYVO for you. Follow along.",
+     "views": 1376,
      "likes": 16,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgyBNlHzyDy/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgyBNUNqV4C/": {
      "published": "2026-12-10T20:32:28",
-     "caption_prefix": "The tee time took effort to protect. Show up like it. That's the thinking behind KYVO.",
+     "caption_prefix": "The tee time took effort to protect. Show up like it. That's the thinking behind KYVO. Follow along while I",
      "views": 591,
      "likes": 9,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgyBNUNqV4C/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgyBLswOgll/": {
      "published": "2026-12-10T20:32:06",
-     "caption_prefix": "Four golfers. Same tee time. Four completely different mornings. One came straight from work.",
-     "views": 572,
+     "caption_prefix": "Four golfers. Same tee time. Four completely different mornings. One came straight from work. One handled",
+     "views": 582,
      "likes": 8,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgyBLswOgll/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgyBKc4hs7H/": {
      "published": "2026-12-10T20:31:58",
-     "caption_prefix": "You made time for the round. That was the hard part. KYVO is being built for golfers who care",
-     "views": 1306,
-     "likes": 23,
+     "caption_prefix": "You made time for the round. That was the hard part. KYVO is being built for golfers who care how they show",
+     "views": 1307,
+     "likes": 24,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgyBKc4hs7H/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgyBG6MhVgG/": {
      "published": "2026-12-10T20:31:43",
-     "caption_prefix": "Public course. Full week. One tee time you protected. KYVO is being built for that round.",
+     "caption_prefix": "Public course. Full week. One tee time you protected. KYVO is being built for that round. Follow KYVO if",
      "views": 513,
      "likes": 11,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgyBG6MhVgG/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/DgyBGvsNSew/": {
      "published": "2026-12-10T20:31:27",
-     "caption_prefix": "If you've ever rehearsed a swing in the kitchen, you're in the right place. I'm building KYVO",
-     "views": 1285,
+     "caption_prefix": "If you've ever rehearsed a swing in the kitchen, you're in the right place. I'm building KYVO for golfers",
+     "views": 1286,
      "likes": 46,
      "comments": 0,
      "url": "https://www.instagram.com/reel/DgyBGvsNSew/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.instagram.com/reel/Dgxe4G0Bqn_/": {
      "published": "2026-12-10T15:32:21",
-     "caption_prefix": "There's nothing on the line Saturday. No trophy. Nobody is handing you anything. You've still",
-     "views": 375,
+     "caption_prefix": "There's nothing on the line Saturday. No trophy. Nobody is handing you anything. You've still checked ten",
+     "views": 382,
      "likes": 7,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dgxe4G0Bqn_/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.instagram.com/reel/Dg9O5W2hZNa/": {
+     "published": "2026-12-15T05:03:43",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 86,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dg9O5W2hZNa/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.instagram.com/reel/Dg8zUQztftl/": {
+     "published": "2026-12-15T01:02:44",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 1312,
+     "likes": 40,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dg8zUQztftl/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.instagram.com/reel/Dg8loXshY-c/": {
+     "published": "2026-12-14T23:02:59",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 1340,
+     "likes": 41,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dg8loXshY-c/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.instagram.com/reel/Dg8YO90BNFG/": {
+     "published": "2026-12-14T21:06:01",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 351,
+     "likes": 8,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dg8YO90BNFG/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.instagram.com/reel/Dg8UZeszxHD/": {
+     "published": "2026-12-14T20:32:27",
+     "caption_prefix": "What would you need to know before trusting a golf gummy? I'm developing KYVO Energy and Focus Gummies around",
+     "views": 156,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dg8UZeszxHD/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.instagram.com/reel/Dg7yE4ms9E-/": {
+     "published": "2026-12-14T15:32:33",
+     "caption_prefix": "You play golf a couple of times a month. You think about it every day. Somebody mentions Saturday and you",
+     "views": 185,
+     "likes": 5,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dg7yE4ms9E-/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.instagram.com/reel/Dg5vi_ZBSyZ/": {
+     "published": "2026-12-13T20:31:55",
+     "caption_prefix": "Why gummies for golf? Because golf preparation has to be simple. Most golfers aren't showing up with a",
+     "views": 1369,
+     "likes": 15,
+     "comments": 2,
+     "url": "https://www.instagram.com/reel/Dg5vi_ZBSyZ/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.instagram.com/reel/Dg5NWvhtLUc/": {
+     "published": "2026-12-13T15:33:28",
+     "caption_prefix": "Finish Strong is not a product claim. It's not me saying a gummy changes your game. It's not a promise that",
+     "views": 375,
+     "likes": 4,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/Dg5NWvhtLUc/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     }
    }
   },
@@ -1059,12 +1151,12 @@
     "2026-11-29": {
      "followers": 16,
      "posts": 5,
-     "views": 1361
+     "views": 1362
     },
     "2026-11-30": {
      "followers": 30,
      "posts": 6,
-     "views": 2678
+     "views": 2682
     },
     "2026-12-01": {
      "followers": 58,
@@ -1074,7 +1166,7 @@
     "2026-12-02": {
      "followers": 72,
      "posts": 5,
-     "views": 8435
+     "views": 8918
     },
     "2026-12-03": {
      "followers": 80,
@@ -1088,238 +1180,248 @@
     },
     "2026-12-05": {
      "posts": 5,
-     "views": 1626,
+     "views": 1680,
      "followers": 89
     },
     "2026-12-06": {
      "followers": 100,
      "posts": 5,
-     "views": 944
+     "views": 945
     },
     "2026-12-07": {
      "followers": 118,
      "posts": 5,
-     "views": 3388
+     "views": 3440
     },
     "2026-12-08": {
      "followers": 130,
      "posts": 5,
-     "views": 2476
+     "views": 2943
     },
     "2026-12-09": {
      "followers": 150,
      "posts": 6,
-     "views": 1073
+     "views": 1074
     },
     "2026-12-10": {
      "posts": 4,
-     "views": 1165,
+     "views": 1171,
      "followers": 162
     },
     "2026-12-11": {
      "followers": 178,
      "posts": 5,
-     "views": 2074
+     "views": 2283
     },
     "2026-12-12": {
      "followers": 201,
      "posts": 5,
-     "views": 975
+     "views": 1162
     },
     "2026-12-13": {
+     "posts": 5,
+     "views": 1010,
+     "followers": 209
+    },
+    "2026-12-14": {
+     "followers": 222,
+     "posts": 5,
+     "views": 835
+    },
+    "2026-12-15": {
      "posts": 1,
-     "views": 128
+     "views": 149
     }
    },
    "posts": {
     "https://www.tiktok.com/@kyvoperformance/video/7715619084645305631": {
      "published": "2026-12-05T01:02:44",
-     "caption_prefix": "A familiar hole can interrupt a perfectly good conversation. You remember the last visit,",
+     "caption_prefix": "A familiar hole can interrupt a perfectly good conversation. You remember the last visit, picture a different",
      "views": 229,
      "likes": 7,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715619084645305631",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715588098356301086": {
      "published": "2026-12-04T23:02:29",
-     "caption_prefix": "The round ends on 18. The conversation doesn't end until the parking lot. That's a group",
+     "caption_prefix": "The round ends on 18. The conversation doesn't end until the parking lot. That's a group of Serious Casual",
      "views": 284,
      "likes": 10,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715588098356301086",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715557235010669855": {
      "published": "2026-12-04T21:02:40",
-     "caption_prefix": "You know plenty about their golf game. Do you know exactly what your golf buddy does for work?",
+     "caption_prefix": "You know plenty about their golf game. Do you know exactly what your golf buddy does for work? Tag them. See",
      "views": 564,
      "likes": 6,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715557235010669855",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715497273827822879": {
      "published": "2026-12-04T17:09:58",
-     "caption_prefix": "A warm-up can become a very ambitious project after one disappointing ball. Suddenly",
+     "caption_prefix": "A warm-up can become a very ambitious project after one disappointing ball. Suddenly a grip, an elbow and",
      "views": 174,
      "likes": 5,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715497273827822879",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715464697746705695": {
      "published": "2026-12-04T15:03:35",
-     "caption_prefix": "The scorecard records the whole round. Your memory keeps one swing in much higher resolution.",
+     "caption_prefix": "The scorecard records the whole round. Your memory keeps one swing in much higher resolution. The sound, the",
      "views": 129,
      "likes": 4,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715464697746705695",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715248596936838430": {
      "published": "2026-12-04T01:05:01",
-     "caption_prefix": "\"Anywhere works.\" Then four different ideas of where. Distance, price, availability.",
+     "caption_prefix": "\"Anywhere works.\" Then four different ideas of where. Distance, price, availability. The preferences show up",
      "views": 262,
      "likes": 2,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715248596936838430",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715217086703783198": {
      "published": "2026-12-03T23:02:45",
-     "caption_prefix": "The new sleeve travels to every round. The scuffed ball does all the work. There's always",
+     "caption_prefix": "The new sleeve travels to every round. The scuffed ball does all the work. There's always a reason to save",
      "views": 211,
      "likes": 3,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715217086703783198",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715186185466940702": {
      "published": "2026-12-03T21:02:49",
-     "caption_prefix": "A tee time turns the forecast into a negotiation. Two apps say rain, one shows a tiny patch",
+     "caption_prefix": "A tee time turns the forecast into a negotiation. Two apps say rain, one shows a tiny patch of sun, and",
      "views": 166,
      "likes": 1,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715186185466940702",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715125129813970207": {
      "published": "2026-12-03T17:05:53",
-     "caption_prefix": "Why two products? Room for your own routine. Energy Gummies and Focus Gummies are in development,",
+     "caption_prefix": "Why two products? Room for your own routine. Energy Gummies and Focus Gummies are in development, being",
      "views": 141,
      "likes": 2,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715125129813970207",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715094684225359135": {
      "published": "2026-12-03T15:07:44",
-     "caption_prefix": "There's a small gap between parking the car and actually arriving. Shoes on, bag out,",
+     "caption_prefix": "There's a small gap between parking the car and actually arriving. Shoes on, bag out, one last thought about",
      "views": 203,
      "likes": 2,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715094684225359135",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714876751213546783": {
      "published": "2026-12-03T01:02:06",
-     "caption_prefix": "Honest answer to the question I get the most. It's not for sale yet, and I'd rather tell you",
+     "caption_prefix": "Honest answer to the question I get the most. It's not for sale yet, and I'd rather tell you that than fake a",
      "views": 178,
      "likes": 0,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714876751213546783",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714845966364413215": {
      "published": "2026-12-02T23:02:40",
-     "caption_prefix": "Some groups have a snack guy. Some snack guys cover every group they're in. Not a punchline.",
+     "caption_prefix": "Some groups have a snack guy. Some snack guys cover every group they're in. Not a punchline. The only one",
      "views": 236,
      "likes": 11,
      "comments": 2,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714845966364413215",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714814899410455839": {
      "published": "2026-12-02T21:02:11",
-     "caption_prefix": "Hot dog, beer, Red Bull, nothing? The turn is a real part of the round and most of us",
+     "caption_prefix": "Hot dog, beer, Red Bull, nothing? The turn is a real part of the round and most of us just grab whatever's in",
      "views": 205,
      "likes": 5,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714814899410455839",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714753813500022030": {
      "published": "2026-12-02T17:05:19",
-     "caption_prefix": "A follower called this out and I felt personally attacked. The satellite map, the zoom,",
-     "views": 292,
+     "caption_prefix": "A follower called this out and I felt personally attacked. The satellite map, the zoom, the plan that will",
+     "views": 293,
      "likes": 12,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714753813500022030",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714722645874445581": {
      "published": "2026-12-02T15:04:06",
-     "caption_prefix": "I keep noticing the same thing on the course and at my desk. The start is easy.",
+     "caption_prefix": "I keep noticing the same thing on the course and at my desk. The start is easy. Holding it together late is",
      "views": 208,
      "likes": 2,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714722645874445581",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714505815570369805": {
      "published": "2026-12-02T01:02:37",
-     "caption_prefix": "Every round has a story and I don't want any of them. Just the number from your last 18.",
-     "views": 7494,
-     "likes": 100,
-     "comments": 331,
+     "caption_prefix": "Every round has a story and I don't want any of them. Just the number from your last 18. I went first. #golf",
+     "views": 7976,
+     "likes": 109,
+     "comments": 348,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714505815570369805",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714475181875416350": {
      "published": "2026-12-01T23:03:45",
-     "caption_prefix": "\"What about the in-the-middle ladies?\" That question sat unanswered in my comments",
+     "caption_prefix": "\"What about the in-the-middle ladies?\" That question sat unanswered in my comments and it shouldn't have. The",
      "views": 225,
      "likes": 4,
      "comments": 2,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714475181875416350",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714443940631530782": {
      "published": "2026-12-01T21:02:32",
-     "caption_prefix": "Post-round, parking lot, phone already out. Some of you have the next tee time booked",
+     "caption_prefix": "Post-round, parking lot, phone already out. Some of you have the next tee time booked before the clubs are in",
      "views": 27,
      "likes": 0,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714443940631530782",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714383244367596831": {
      "published": "2026-12-01T17:07:01",
-     "caption_prefix": "\"It's my version of church.\" One comment said it better than I ever could. Some of us",
+     "caption_prefix": "\"It's my version of church.\" One comment said it better than I ever could. Some of us have had the same",
      "views": 17,
      "likes": 1,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714383244367596831",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714353441828556062": {
      "published": "2026-12-01T15:11:21",
-     "caption_prefix": "The real pre-round routine beats anything a brand would invent. Uncrustables.",
+     "caption_prefix": "The real pre-round routine beats anything a brand would invent. Uncrustables. A Yeti full of espresso. The",
      "views": 139,
      "likes": 1,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714353441828556062",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714134913397689613": {
      "published": "2026-12-01T01:03:21",
-     "caption_prefix": "Every group has one person who actually books the tee time. Everyone else replies",
+     "caption_prefix": "Every group has one person who actually books the tee time. Everyone else replies \"I'm in.\" Tag the one who",
      "views": 198,
      "likes": 1,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7714134913397689613",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7714103976081329439": {
      "published": "2026-11-30T23:03:15",
@@ -1458,363 +1560,453 @@
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717474335551769887": {
      "published": "2026-12-10T01:02:03",
-     "caption_prefix": "One last ball. Unless it's a bad one. You can't leave on a bad one. Follow KYVO if",
+     "caption_prefix": "One last ball. Unless it's a bad one. You can't leave on a bad one. Follow KYVO if \"last ball\" has ever meant",
      "views": 27,
      "likes": 1,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717474335551769887",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717443826138320159": {
      "published": "2026-12-09T23:03:39",
-     "caption_prefix": "\"It's just golf.\" Said by someone who has never driven home in silence over a three-putt.",
-     "views": 258,
-     "likes": 6,
+     "caption_prefix": "\"It's just golf.\" Said by someone who has never driven home in silence over a three-putt. Follow KYVO if it",
+     "views": 259,
+     "likes": 7,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717443826138320159",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717412571933969695": {
      "published": "2026-12-09T21:02:17",
-     "caption_prefix": "It only takes one. One pure seven-iron and the other ninety-odd shots stop mattering.",
+     "caption_prefix": "It only takes one. One pure seven-iron and the other ninety-odd shots stop mattering. Follow KYVO for the",
      "views": 16,
      "likes": 1,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717412571933969695",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717353037731351838": {
      "published": "2026-12-09T17:11:21",
-     "caption_prefix": "Four-plus hours. Thousands of steps. A decision every few minutes. Golf asks more of you",
+     "caption_prefix": "Four-plus hours. Thousands of steps. A decision every few minutes. Golf asks more of you than it looks like",
      "views": 465,
      "likes": 23,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717353037731351838",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717320129616383262": {
      "published": "2026-12-09T15:03:39",
-     "caption_prefix": "Booking the tee time is the easy part. Getting all four of you there on time is the real round.",
+     "caption_prefix": "Booking the tee time is the easy part. Getting all four of you there on time is the real round. Who in your",
      "views": 19,
      "likes": 0,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717320129616383262",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717103366412782879": {
      "published": "2026-12-09T01:02:28",
-     "caption_prefix": "What happens before your tee time is part of the round. The drive, the coffee, shoes on",
+     "caption_prefix": "What happens before your tee time is part of the round. The drive, the coffee, shoes on in the lot, the walk",
      "views": 200,
      "likes": 5,
      "comments": 2,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717103366412782879",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717103340244569358": {
      "published": "2026-12-09T01:02:17",
-     "caption_prefix": "Golf fits around work, family and everything else. You still care how you play.",
+     "caption_prefix": "Golf fits around work, family and everything else. You still care how you play. That's the golfer I'm",
      "views": 115,
      "likes": 0,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717103340244569358",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717072660231933215": {
      "published": "2026-12-08T23:03:14",
-     "caption_prefix": "You play once. You think about it all week. The swing in the kitchen. The forecast at lunch.",
-     "views": 1707,
-     "likes": 77,
-     "comments": 11,
+     "caption_prefix": "You play once. You think about it all week. The swing in the kitchen. The forecast at lunch. The group chat",
+     "views": 2174,
+     "likes": 110,
+     "comments": 13,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717072660231933215",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717041630800284958": {
      "published": "2026-12-08T21:02:54",
-     "caption_prefix": "The tee time is Saturday. The round started days ago. Weather checked. Outfit picked.",
+     "caption_prefix": "The tee time is Saturday. The round started days ago. Weather checked. Outfit picked. Course looked up twice.",
      "views": 272,
      "likes": 7,
      "comments": 3,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717041630800284958",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716980164684549406": {
      "published": "2026-12-08T17:04:42",
-     "caption_prefix": "Nothing on the line. No trophy, no paycheck. You still stood over that four-footer",
+     "caption_prefix": "Nothing on the line. No trophy, no paycheck. You still stood over that four-footer like it mattered. Follow",
      "views": 196,
      "likes": 6,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716980164684549406",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716949015002090783": {
      "published": "2026-12-08T15:03:39",
-     "caption_prefix": "Golf doesn't need gym hype. It's four-plus hours of walking, waiting and deciding.",
+     "caption_prefix": "Golf doesn't need gym hype. It's four-plus hours of walking, waiting and deciding. I'm building KYVO around",
      "views": 138,
      "likes": 0,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716949015002090783",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716732082399005982": {
      "published": "2026-12-08T01:01:42",
-     "caption_prefix": "The clean towel. The tee time you guarded all week. The swing you rehearsed in the kitchen.",
+     "caption_prefix": "The clean towel. The tee time you guarded all week. The swing you rehearsed in the kitchen. Those details are",
      "views": 163,
      "likes": 2,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716732082399005982",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716701694783933727": {
      "published": "2026-12-07T23:03:47",
-     "caption_prefix": "A round of golf takes four hours on the course. It takes about four days in your head.",
-     "views": 2428,
-     "likes": 114,
-     "comments": 7,
+     "caption_prefix": "A round of golf takes four hours on the course. It takes about four days in your head. Follow KYVO if",
+     "views": 2479,
+     "likes": 117,
+     "comments": 8,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716701694783933727",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716670608771140894": {
      "published": "2026-12-07T21:03:07",
-     "caption_prefix": "Being new at something as an adult is uncomfortable. Golf makes you feel that over and over,",
-     "views": 245,
+     "caption_prefix": "Being new at something as an adult is uncomfortable. Golf makes you feel that over and over, and you keep",
+     "views": 246,
      "likes": 8,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716670608771140894",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716615654245207326": {
      "published": "2026-12-07T17:30:05",
-     "caption_prefix": "\"We should play soon\" has been said for months. Pick a date. Send it to the group.",
+     "caption_prefix": "\"We should play soon\" has been said for months. Pick a date. Send it to the group. Send this to the buddy you",
      "views": 130,
      "likes": 2,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716615654245207326",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716595282254761247": {
      "published": "2026-12-07T16:10:51",
-     "caption_prefix": "There's a photo of a golf hole on your phone that nobody else finds interesting.",
+     "caption_prefix": "There's a photo of a golf hole on your phone that nobody else finds interesting. You know which hole, which",
      "views": 220,
      "likes": 7,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716595282254761247",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716361162786475278": {
      "published": "2026-12-07T01:02:26",
-     "caption_prefix": "The first round is the hardest one to show up for. New course, new group, or first time out",
+     "caption_prefix": "The first round is the hardest one to show up for. New course, new group, or first time out in a while. It",
      "views": 365,
      "likes": 21,
      "comments": 2,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716361162786475278",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716330928720629023": {
      "published": "2026-12-06T23:04:55",
-     "caption_prefix": "The whole week gets arranged around one tee time. Meetings move. Errands get done early.",
+     "caption_prefix": "The whole week gets arranged around one tee time. Meetings move. Errands get done early. Nobody is told why.",
      "views": 28,
      "likes": 1,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716330928720629023",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716299728224390413": {
      "published": "2026-12-06T21:04:02",
-     "caption_prefix": "Three in a row and then you'll go. Unless the third one wasn't convincing. Follow KYVO if",
-     "views": 190,
+     "caption_prefix": "Three in a row and then you'll go. Unless the third one wasn't convincing. Follow KYVO if a hallway putt has",
+     "views": 191,
      "likes": 3,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716299728224390413",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716238305494387999": {
      "published": "2026-12-06T17:05:44",
-     "caption_prefix": "A first tee with three strangers can be awkward. So can checking the tee sheet all morning",
+     "caption_prefix": "A first tee with three strangers can be awkward. So can checking the tee sheet all morning after deciding not",
      "views": 359,
      "likes": 21,
      "comments": 2,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716238305494387999",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7716207982375111966": {
      "published": "2026-12-06T15:08:05",
-     "caption_prefix": "The alarm you'd snooze on a workday. On a golf day you're up before it goes off.",
+     "caption_prefix": "The alarm you'd snooze on a workday. On a golf day you're up before it goes off. Follow KYVO if a tee time is",
      "views": 168,
      "likes": 2,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7716207982375111966",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715990058066513165": {
      "published": "2026-12-06T01:02:20",
-     "caption_prefix": "Happy to be out there. Still annoyed about that putt. Both can fit in the same round.",
+     "caption_prefix": "Happy to be out there. Still annoyed about that putt. Both can fit in the same round. Follow KYVO for the",
      "views": 199,
      "likes": 3,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715990058066513165",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715959106091191565": {
      "published": "2026-12-05T23:02:14",
-     "caption_prefix": "Fix yours. Then fix one more. Nobody's watching and it doesn't go on the scorecard.",
-     "views": 718,
-     "likes": 26,
+     "caption_prefix": "Fix yours. Then fix one more. Nobody's watching and it doesn't go on the scorecard. You do it anyway. Follow",
+     "views": 772,
+     "likes": 30,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715959106091191565",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715928206829735198": {
      "published": "2026-12-05T21:02:15",
-     "caption_prefix": "Caring about your game and being good company can exist in the same round.",
+     "caption_prefix": "Caring about your game and being good company can exist in the same round. One missed putt doesn't require a",
      "views": 294,
      "likes": 11,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715928206829735198",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715867292814298399": {
      "published": "2026-12-05T17:05:54",
-     "caption_prefix": "The casual round with your buddies usually gets the most careful preparation. Clothes out,",
+     "caption_prefix": "The casual round with your buddies usually gets the most careful preparation. Clothes out, matching hat and",
      "views": 195,
      "likes": 10,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715867292814298399",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7715835958213545246": {
      "published": "2026-12-05T15:04:32",
-     "caption_prefix": "The calendar says casual golfer. The expectations on the first tee say aspiring tour pro.",
+     "caption_prefix": "The calendar says casual golfer. The expectations on the first tee say aspiring tour pro. Follow KYVO if both",
      "views": 190,
      "likes": 2,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7715835958213545246",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7718587530865675550": {
      "published": "2026-12-13T01:01:52",
-     "caption_prefix": "Serious doesn't mean professional. You can care about your game and still laugh at your worst shots.",
-     "views": 128,
-     "likes": 3,
+     "caption_prefix": "Serious doesn't mean professional. You can care about your game and still laugh at your worst shots. Both are",
+     "views": 184,
+     "likes": 6,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7718587530865675550",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7718557157049863455": {
      "published": "2026-12-12T23:03:59",
-     "caption_prefix": "Four golfers. Same tee time. Four completely different mornings. One came straight from work.",
-     "views": 166,
+     "caption_prefix": "Four golfers. Same tee time. Four completely different mornings. One came straight from work. One did school",
+     "views": 181,
      "likes": 3,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7718557157049863455",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7718526053114826014": {
      "published": "2026-12-12T21:03:09",
-     "caption_prefix": "Testing a sample while the formulas were still being worked on. Nothing here is final.",
-     "views": 177,
+     "caption_prefix": "Testing a sample while the formulas were still being worked on. Nothing here is final. This is what building",
+     "views": 181,
      "likes": 1,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7718526053114826014",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7718465379768569119": {
      "published": "2026-12-12T17:07:50",
-     "caption_prefix": "You know the type. Checks the forecast on Tuesday. Cleans the grooves on Friday.",
-     "views": 240,
-     "likes": 12,
-     "comments": 0,
+     "caption_prefix": "You know the type. Checks the forecast on Tuesday. Cleans the grooves on Friday. Says \"oh, I play here and",
+     "views": 401,
+     "likes": 19,
+     "comments": 2,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7718465379768569119",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7718433490269768990": {
      "published": "2026-12-12T15:04:16",
-     "caption_prefix": "What we're building: Energy Gummies and Focus Gummies, being designed to pair in a pre-round routine",
-     "views": 133,
+     "caption_prefix": "What we're building: Energy Gummies and Focus Gummies, being designed to pair in a pre-round routine and",
+     "views": 135,
      "likes": 1,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7718433490269768990",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7718216684045192478": {
      "published": "2026-12-12T01:02:46",
-     "caption_prefix": "Open week is a reminder of how hard this game is for the best players in the world.",
-     "views": 259,
+     "caption_prefix": "Open week is a reminder of how hard this game is for the best players in the world. Then Saturday comes and",
+     "views": 264,
      "likes": 5,
-     "comments": 0,
+     "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7718216684045192478",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7718186471131237663": {
      "published": "2026-12-11T23:05:33",
-     "caption_prefix": "What is KYVO? Two products in development, Energy Gummies and Focus Gummies, being designed",
-     "views": 168,
-     "likes": 0,
+     "caption_prefix": "What is KYVO? Two products in development, Energy Gummies and Focus Gummies, being designed around the",
+     "views": 169,
+     "likes": 1,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7718186471131237663",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7718155160882515214": {
      "published": "2026-12-11T21:04:00",
-     "caption_prefix": "You fit golf around a full life and still care about every shot. That's a Serious Casual Golfer.",
-     "views": 904,
-     "likes": 28,
+     "caption_prefix": "You fit golf around a full life and still care about every shot. That's a Serious Casual Golfer. Follow KYVO",
+     "views": 1090,
+     "likes": 30,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7718155160882515214",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7718094876658765070": {
      "published": "2026-12-11T17:10:13",
-     "caption_prefix": "Every group has one person with a snack plan. Jerky, waffles, a backup granola bar.",
-     "views": 264,
+     "caption_prefix": "Every group has one person with a snack plan. Jerky, waffles, a backup granola bar. Everyone else has a gas",
+     "views": 266,
      "likes": 8,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7718094876658765070",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7718064394734734622": {
      "published": "2026-12-11T15:12:02",
-     "caption_prefix": "Same group. Same tee time. Same jokes for years. Some golf groups outlast jobs.",
-     "views": 395,
-     "likes": 13,
+     "caption_prefix": "Same group. Same tee time. Same jokes for years. Some golf groups outlast jobs. How long has yours been",
+     "views": 413,
+     "likes": 14,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7718064394734734622",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717845704139377951": {
      "published": "2026-12-11T01:03:09",
-     "caption_prefix": "Most golfers have a warm-up. Fewer have a pre-round ritual. It's usually a gas station stop",
-     "views": 343,
+     "caption_prefix": "Most golfers have a warm-up. Fewer have a pre-round ritual. It's usually a gas station stop and a rush to the",
+     "views": 345,
      "likes": 18,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717845704139377951",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717814534202723614": {
      "published": "2026-12-10T23:02:04",
-     "caption_prefix": "The countdown starts the moment the tee time is booked. Four days. Three. Then the night before,",
+     "caption_prefix": "The countdown starts the moment the tee time is booked. Four days. Three. Then the night before, when nobody",
      "views": 421,
      "likes": 9,
      "comments": 1,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717814534202723614",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717784167081135391": {
      "published": "2026-12-10T21:04:16",
-     "caption_prefix": "The drive home is where the round gets replayed. Every putt, every club choice, and somehow",
-     "views": 395,
-     "likes": 39,
+     "caption_prefix": "The drive home is where the round gets replayed. Every putt, every club choice, and somehow the next tee",
+     "views": 398,
+     "likes": 40,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717784167081135391",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7717691653607263518": {
      "published": "2026-12-10T15:05:19",
-     "caption_prefix": "One round this week. That's it. So the clubs are clean, the forecast is checked and the alarm",
-     "views": 322,
+     "caption_prefix": "One round this week. That's it. So the clubs are clean, the forecast is checked and the alarm is already set.",
+     "views": 325,
      "likes": 14,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7717691653607263518",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7719329979447758111": {
+     "published": "2026-12-15T01:02:54",
+     "caption_prefix": "Finish Strong is not a product claim. It's not a promise that golf gets easier. To me it's an attitude: you",
+     "views": 149,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7719329979447758111",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7719299453361999134": {
+     "published": "2026-12-14T23:04:28",
+     "caption_prefix": "Two bags in the car. One for work, one for golf. Only one of them gets checked twice before you leave the",
+     "views": 277,
+     "likes": 5,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7719299453361999134",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7719267970530217247": {
+     "published": "2026-12-14T21:02:20",
+     "caption_prefix": "You play golf a couple of times a month. You think about it every day. A small part of your calendar and a",
+     "views": 202,
+     "likes": 9,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7719267970530217247",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7719207262916578590": {
+     "published": "2026-12-14T17:06:53",
+     "caption_prefix": "Tee time is Saturday. It's Thursday and you've checked the weather three times. One app says rain. One looks",
+     "views": 23,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7719207262916578590",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7719176772234874142": {
+     "published": "2026-12-14T15:08:41",
+     "caption_prefix": "The round doesn't start on the first tee. It starts with the sleep you got, the five minutes you gave",
+     "views": 234,
+     "likes": 6,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7719176772234874142",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7718958638731201822": {
+     "published": "2026-12-14T01:01:55",
+     "caption_prefix": "Nobody wants to decode a supplement label in a golf course parking lot. So while the Energy and Focus gummies",
+     "views": 99,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7718958638731201822",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7718927984505244958": {
+     "published": "2026-12-13T23:03:00",
+     "caption_prefix": "No time for the range all week. Somehow you've still taken 40 practice swings. No club. Just working on",
+     "views": 184,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7718927984505244958",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7718897161320025357": {
+     "published": "2026-12-13T21:03:19",
+     "caption_prefix": "\"We need a fourth.\" You haven't said yes yet. You're already checking the calendar and the drive time. What's",
+     "views": 329,
+     "likes": 9,
+     "comments": 2,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7718897161320025357",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7718835774648503583": {
+     "published": "2026-12-13T17:04:58",
+     "caption_prefix": "Work bag in the back seat. Clubs in the trunk. A tee time that only happens if work ends on time. Follow KYVO",
+     "views": 135,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7718835774648503583",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7718804895809195295": {
+     "published": "2026-12-13T15:05:29",
+     "caption_prefix": "Still at work. Already on the first tee. The meeting is running long and you're deciding between driver and",
+     "views": 178,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7718804895809195295",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     }
    }
   },
@@ -2224,13 +2416,13 @@
      "posts": 3
     },
     "2026-12-08": {
-     "followers": 1599,
-     "views": 498,
+     "followers": 1597,
+     "views": 500,
      "posts": 2
     },
     "2026-12-09": {
-     "followers": 1599,
-     "views": 1590,
+     "followers": 1598,
+     "views": 1594,
      "posts": 11
     },
     "2026-12-10": {
@@ -2247,71 +2439,84 @@
      "followers": 1597,
      "views": 924,
      "posts": 5
+    },
+    "2026-12-13": {
+     "followers": 1596,
+     "views": 909,
+     "posts": 5
+    },
+    "2026-12-14": {
+     "followers": 1596,
+     "views": 1418,
+     "posts": 7
+    },
+    "2026-12-15": {
+     "posts": 6
     }
    },
    "posts": {
     "https://www.facebook.com/reel/3202782086719780/": {
      "published": "2026-12-04T23:32:44",
-     "caption_prefix": "Here's where KYVO fits before a round. Two products in development: Energy Gummies and Focus Gummies.",
-     "views": 239,
+     "caption_prefix": "Here's where KYVO fits before a round. Two products in development: Energy Gummies and Focus Gummies. A",
+     "views": 240,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/3202782086719780/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1712752810196770/": {
      "published": "2026-12-04T23:30:35",
-     "caption_prefix": "Here's where KYVO fits before a round. Two products in development: Energy Gummies and Focus Gummies.",
+     "caption_prefix": "Here's where KYVO fits before a round. Two products in development: Energy Gummies and Focus Gummies. A",
      "views": 239,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1712752810196770/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/2990685091288467/": {
      "published": "2026-12-03T23:33:48",
-     "caption_prefix": "Golf isn't my job. I still care how I play. I'm a dad with a day job, building KYVO after hours.",
+     "caption_prefix": "Golf isn't my job. I still care how I play. I'm a dad with a day job, building KYVO after hours. I love being",
      "views": 1015,
      "likes": 3,
      "comments": null,
      "url": "https://www.facebook.com/reel/2990685091288467/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1679556207268183/": {
      "published": "2026-12-03T23:30:40",
-     "caption_prefix": "Golf isn't my job. I still care how I play. I'm a dad with a day job, building KYVO after hours.",
+     "caption_prefix": "Golf isn't my job. I still care how I play. I'm a dad with a day job, building KYVO after hours. I love being",
      "views": 193,
      "likes": 1,
      "comments": null,
      "url": "https://www.facebook.com/reel/1679556207268183/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1151080767710052/": {
      "published": "2026-12-02T23:30:37",
-     "caption_prefix": "I said the Serious Casual Golfer starts thinking about Saturday's round on Tuesday.",
+     "caption_prefix": "I said the Serious Casual Golfer starts thinking about Saturday's round on Tuesday. You said that was too",
      "views": 204,
      "likes": 3,
      "comments": null,
      "url": "https://www.facebook.com/reel/1151080767710052/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/2410928406405016/": {
      "published": "2026-12-01T23:30:38",
-     "caption_prefix": "Three things I've learned from the people who follow this page. Nobody has a plan.",
+     "caption_prefix": "Three things I've learned from the people who follow this page. Nobody has a plan. You have a pre-round menu:",
      "views": 261,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/2410928406405016/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/29964156719939011/": {
      "published": "2026-12-01T15:31:18",
-     "caption_prefix": "Comment CLUBHOUSE we will send you the link to join our email list for first access",
+     "caption_prefix": "Comment CLUBHOUSE we will send you the link to join our email list for first access to becoming a founding",
      "views": 202,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/29964156719939011/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1791752535236556/": {
      "published": "2026-11-30T23:30:39",
@@ -2549,354 +2754,489 @@
     },
     "https://www.facebook.com/reel/1520163823311814/": {
      "published": "2026-12-09T20:32:50",
-     "caption_prefix": "Caring about your game and having a full life aren't opposites. That's the whole idea behind KYVO.",
+     "caption_prefix": "Caring about your game and having a full life aren't opposites. That's the whole idea behind KYVO. Comment",
      "views": 3,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1520163823311814/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/2294331521117167/": {
      "published": "2026-12-09T20:32:03",
-     "caption_prefix": "You think about golf more than you play it. So do I. KYVO is being built for that golfer.",
+     "caption_prefix": "You think about golf more than you play it. So do I. KYVO is being built for that golfer. Follow KYVO if",
      "views": 5,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/2294331521117167/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1190980860489692/": {
      "published": "2026-12-09T20:31:40",
-     "caption_prefix": "New here? I'm Thomas James, and I'm building KYVO for the Serious Casual Golfer.",
-     "views": 4,
+     "caption_prefix": "New here? I'm Thomas James, and I'm building KYVO for the Serious Casual Golfer. Energy Gummies and Focus",
+     "views": 5,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1190980860489692/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/2773758763079997/": {
      "published": "2026-12-09T20:31:32",
-     "caption_prefix": "Work Monday. Tee time Saturday. Thinking about it all week. That's who KYVO is for.",
-     "views": 220,
+     "caption_prefix": "Work Monday. Tee time Saturday. Thinking about it all week. That's who KYVO is for. Follow KYVO if that's you.",
+     "views": 221,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/2773758763079997/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1972963604115667/": {
      "published": "2026-12-09T20:31:32",
-     "caption_prefix": "Somebody says Saturday and you already know you're in. I'm building KYVO for that golfer.",
+     "caption_prefix": "Somebody says Saturday and you already know you're in. I'm building KYVO for that golfer. Follow KYVO if",
      "views": 220,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1972963604115667/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1545937340923995/": {
      "published": "2026-12-09T20:31:31",
-     "caption_prefix": "Not on tour. Not playing five times a week. When there's a tee time, everything else waits.",
+     "caption_prefix": "Not on tour. Not playing five times a week. When there's a tee time, everything else waits. That's a Serious",
      "views": 246,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1545937340923995/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1022707924232344/": {
      "published": "2026-12-09T20:30:52",
-     "caption_prefix": "Caring about your game and having a full life aren't opposites. That's the whole idea behind KYVO.",
+     "caption_prefix": "Caring about your game and having a full life aren't opposites. That's the whole idea behind KYVO. Comment",
      "views": 203,
      "likes": 1,
      "comments": null,
      "url": "https://www.facebook.com/reel/1022707924232344/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1830065448211915/": {
      "published": "2026-12-09T19:55:36",
-     "caption_prefix": "We are getting close. Final samples are here. First production run is a couple weeks away.",
-     "views": 217,
+     "caption_prefix": "We are getting close. Final samples are here. First production run is a couple weeks away. I need your help",
+     "views": 219,
      "likes": 1,
      "comments": null,
      "url": "https://www.facebook.com/reel/1830065448211915/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1031247603376710/": {
      "published": "2026-12-09T15:33:43",
-     "caption_prefix": "It's not for sale yet, and I'd rather tell you that than fake a launch date.",
+     "caption_prefix": "It's not for sale yet, and I'd rather tell you that than fake a launch date. When it's ready, Clubhouse",
      "views": 193,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1031247603376710/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1178218054588107/": {
      "published": "2026-12-09T15:31:33",
-     "caption_prefix": "It's not for sale yet, and I'd rather tell you that than fake a launch date.",
+     "caption_prefix": "It's not for sale yet, and I'd rather tell you that than fake a launch date. When it's ready, Clubhouse",
      "views": 201,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1178218054588107/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1646281517296913/": {
      "published": "2026-12-08T23:32:25",
-     "caption_prefix": "\"We need a fourth.\" You open the calendar. You check Google Maps. 35 minutes there,",
+     "caption_prefix": "\"We need a fourth.\" You open the calendar. You check Google Maps. 35 minutes there, four and a half hours, 35",
      "views": 221,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1646281517296913/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1458441825920917/": {
      "published": "2026-12-08T23:30:37",
-     "caption_prefix": "\"We need a fourth.\" You open the calendar. You check Google Maps. 35 minutes there,",
-     "views": 253,
+     "caption_prefix": "\"We need a fourth.\" You open the calendar. You check Google Maps. 35 minutes there, four and a half hours, 35",
+     "views": 254,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1458441825920917/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/30258033937132205/": {
      "published": "2026-12-07T23:32:06",
-     "caption_prefix": "It's only Thursday. You've checked the weather app a few times already and your tee time",
+     "caption_prefix": "It's only Thursday. You've checked the weather app a few times already and your tee time isn't until",
      "views": 199,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/30258033937132205/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1152657844221271/": {
      "published": "2026-12-07T23:30:37",
-     "caption_prefix": "It's only Thursday. You've checked the weather app a few times already and your tee time",
+     "caption_prefix": "It's only Thursday. You've checked the weather app a few times already and your tee time isn't until",
      "views": 284,
      "likes": 1,
      "comments": null,
      "url": "https://www.facebook.com/reel/1152657844221271/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1148612848061412/": {
      "published": "2026-12-06T23:32:02",
-     "caption_prefix": "Work bag in the back seat. Clubs in the trunk. A tee time that only happens if work ends on time.",
+     "caption_prefix": "Work bag in the back seat. Clubs in the trunk. A tee time that only happens if work ends on time. That's the",
      "views": 210,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1148612848061412/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/4557878047862329/": {
      "published": "2026-12-06T23:30:35",
-     "caption_prefix": "Work bag in the back seat. Clubs in the trunk. A tee time that only happens if work ends on time.",
+     "caption_prefix": "Work bag in the back seat. Clubs in the trunk. A tee time that only happens if work ends on time. That's the",
      "views": 252,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/4557878047862329/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/2156451045032244/": {
      "published": "2026-12-05T23:32:42",
-     "caption_prefix": "You can take golf seriously and not be great at it. You can want to play well and still laugh",
+     "caption_prefix": "You can take golf seriously and not be great at it. You can want to play well and still laugh at your worst",
      "views": 197,
      "likes": 3,
      "comments": null,
      "url": "https://www.facebook.com/reel/2156451045032244/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1626256572050683/": {
      "published": "2026-12-05T23:30:36",
-     "caption_prefix": "You can take golf seriously and not be great at it. You can want to play well and still laugh",
+     "caption_prefix": "You can take golf seriously and not be great at it. You can want to play well and still laugh at your worst",
      "views": 294,
      "likes": 1,
      "comments": null,
      "url": "https://www.facebook.com/reel/1626256572050683/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1220854543602513/": {
      "published": "2026-12-12T20:32:40",
-     "caption_prefix": "You don't have to play golf for a living to care how you play. I'm building KYVO for the golfer",
-     "views": 227,
+     "caption_prefix": "You don't have to play golf for a living to care how you play. I'm building KYVO for the golfer who fits the",
+     "views": 233,
      "likes": 2,
      "comments": null,
      "url": "https://www.facebook.com/reel/1220854543602513/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1491111539808960/": {
      "published": "2026-12-12T20:30:39",
-     "caption_prefix": "You don't have to play golf for a living to care how you play. I'm building KYVO for the golfer",
-     "views": 251,
+     "caption_prefix": "You don't have to play golf for a living to care how you play. I'm building KYVO for the golfer who fits the",
+     "views": 254,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1491111539808960/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1120153267737351/": {
      "published": "2026-12-12T15:32:35",
-     "caption_prefix": "Golf is a small part of your calendar and a big part of your head. That's the golfer",
-     "views": 191,
+     "caption_prefix": "Golf is a small part of your calendar and a big part of your head. That's the golfer I'm building KYVO for.",
+     "views": 192,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1120153267737351/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1147510888123688/": {
      "published": "2026-12-12T15:30:39",
-     "caption_prefix": "Golf is a small part of your calendar and a big part of your head. That's the golfer",
-     "views": 191,
+     "caption_prefix": "Golf is a small part of your calendar and a big part of your head. That's the golfer I'm building KYVO for.",
+     "views": 194,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1147510888123688/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/2723013591502446/": {
      "published": "2026-12-11T20:32:24",
-     "caption_prefix": "The Clubhouse is where KYVO gets built. Members have already voted on flavors and packaging.",
-     "views": 2,
+     "caption_prefix": "The Clubhouse is where KYVO gets built. Members have already voted on flavors and packaging. The founding",
+     "views": 3,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/2723013591502446/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1568230571796108/": {
      "published": "2026-12-11T20:32:05",
-     "caption_prefix": "You booked the early tee time when you could have slept in. I'm building KYVO for golfers like that.",
-     "views": 1,
+     "caption_prefix": "You booked the early tee time when you could have slept in. I'm building KYVO for golfers like that. Follow",
+     "views": 2,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1568230571796108/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/2275028783895732/": {
      "published": "2026-12-11T20:31:48",
-     "caption_prefix": "Your handicap doesn't decide how much you love golf. KYVO is being built for golfers who care,",
+     "caption_prefix": "Your handicap doesn't decide how much you love golf. KYVO is being built for golfers who care, whatever the",
      "views": 245,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/2275028783895732/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/2116678529033987/": {
      "published": "2026-12-11T20:31:47",
-     "caption_prefix": "Golf isn't your job. You still care how you play. That's who KYVO is being built for.",
-     "views": 215,
+     "caption_prefix": "Golf isn't your job. You still care how you play. That's who KYVO is being built for. Follow along.",
+     "views": 217,
      "likes": 1,
      "comments": null,
      "url": "https://www.facebook.com/reel/2116678529033987/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1093411350243132/": {
      "published": "2026-12-11T20:31:33",
-     "caption_prefix": "Send this to the golfer in your group who cares the most. KYVO is being built for them.",
+     "caption_prefix": "Send this to the golfer in your group who cares the most. KYVO is being built for them. Follow along.",
      "views": 211,
      "likes": 3,
      "comments": null,
      "url": "https://www.facebook.com/reel/1093411350243132/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/2850795208668873/": {
      "published": "2026-12-11T20:30:53",
-     "caption_prefix": "The Clubhouse is where KYVO gets built. Members have already voted on flavors and packaging.",
-     "views": 192,
+     "caption_prefix": "The Clubhouse is where KYVO gets built. Members have already voted on flavors and packaging. The founding",
+     "views": 193,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/2850795208668873/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1565622958921369/": {
      "published": "2026-12-11T15:33:42",
-     "caption_prefix": "Most golfers have a pre-round. It just happened by accident. KYVO is being built to make",
-     "views": 225,
+     "caption_prefix": "Most golfers have a pre-round. It just happened by accident. KYVO is being built to make that part a little",
+     "views": 226,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1565622958921369/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1512034297470071/": {
      "published": "2026-12-11T15:31:39",
-     "caption_prefix": "Most golfers have a pre-round. It just happened by accident. KYVO is being built to make",
+     "caption_prefix": "Most golfers have a pre-round. It just happened by accident. KYVO is being built to make that part a little",
      "views": 217,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1512034297470071/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/3027224254293296/": {
      "published": "2026-12-10T20:32:33",
-     "caption_prefix": "The tee time took effort to protect. Show up like it. That's the thinking behind KYVO.",
-     "views": 3,
+     "caption_prefix": "The tee time took effort to protect. Show up like it. That's the thinking behind KYVO. Follow along while I",
+     "views": 6,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/3027224254293296/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/2347729706077310/": {
      "published": "2026-12-10T20:32:33",
-     "caption_prefix": "Golf has to fit around a real life. You still take it seriously. I'm building KYVO for you.",
-     "views": 7,
+     "caption_prefix": "Golf has to fit around a real life. You still take it seriously. I'm building KYVO for you. Follow along.",
+     "views": 9,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/2347729706077310/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1108853255520511/": {
      "published": "2026-12-10T20:32:13",
-     "caption_prefix": "Four golfers. Same tee time. Four completely different mornings. One came straight from work.",
-     "views": 5,
+     "caption_prefix": "Four golfers. Same tee time. Four completely different mornings. One came straight from work. One handled",
+     "views": 6,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1108853255520511/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1766610468222518/": {
      "published": "2026-12-10T20:32:04",
-     "caption_prefix": "You made time for the round. That was the hard part. KYVO is being built for golfers who care",
-     "views": 236,
+     "caption_prefix": "You made time for the round. That was the hard part. KYVO is being built for golfers who care how they show",
+     "views": 237,
      "likes": 1,
      "comments": null,
      "url": "https://www.facebook.com/reel/1766610468222518/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1509396751117445/": {
      "published": "2026-12-10T20:31:49",
-     "caption_prefix": "Public course. Full week. One tee time you protected. KYVO is being built for that round.",
-     "views": 224,
+     "caption_prefix": "Public course. Full week. One tee time you protected. KYVO is being built for that round. Follow KYVO if",
+     "views": 226,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1509396751117445/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1148158794726213/": {
      "published": "2026-12-10T20:31:33",
-     "caption_prefix": "If you've ever rehearsed a swing in the kitchen, you're in the right place. I'm building KYVO",
-     "views": 237,
+     "caption_prefix": "If you've ever rehearsed a swing in the kitchen, you're in the right place. I'm building KYVO for golfers",
+     "views": 239,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1148158794726213/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1455975823273677/": {
      "published": "2026-12-10T20:30:54",
-     "caption_prefix": "Four golfers. Same tee time. Four completely different mornings. One came straight from work.",
+     "caption_prefix": "Four golfers. Same tee time. Four completely different mornings. One came straight from work. One handled",
      "views": 216,
      "likes": 1,
      "comments": null,
      "url": "https://www.facebook.com/reel/1455975823273677/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1676301064277705/": {
      "published": "2026-12-10T15:32:27",
-     "caption_prefix": "There's nothing on the line Saturday. No trophy. Nobody is handing you anything. You've still",
+     "caption_prefix": "There's nothing on the line Saturday. No trophy. Nobody is handing you anything. You've still checked ten",
      "views": 224,
      "likes": 2,
      "comments": null,
      "url": "https://www.facebook.com/reel/1676301064277705/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     },
     "https://www.facebook.com/reel/1463089868739662/": {
      "published": "2026-12-10T15:31:09",
-     "caption_prefix": "There's nothing on the line Saturday. No trophy. Nobody is handing you anything. You've still",
+     "caption_prefix": "There's nothing on the line Saturday. No trophy. Nobody is handing you anything. You've still checked ten",
      "views": 239,
      "likes": 1,
      "comments": null,
      "url": "https://www.facebook.com/reel/1463089868739662/",
-     "fetched_at": "2026-12-13T08:42:00-05:00"
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/2261337917820400/": {
+     "published": "2026-12-15T15:32:37",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 196,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/2261337917820400/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/1795973608151736/": {
+     "published": "2026-12-15T15:32:29",
+     "caption_prefix": "When I think about KYVO, I think about an open trunk. Straight from work. Changing in the parking lot.",
+     "views": 164,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1795973608151736/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/1513945287315265/": {
+     "published": "2026-12-15T15:30:59",
+     "caption_prefix": "When I think about KYVO, I think about an open trunk. Straight from work. Changing in the parking lot.",
+     "views": 154,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1513945287315265/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/1655565805555654/": {
+     "published": "2026-12-15T05:03:50",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 3,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1655565805555654/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/3684816528354531/": {
+     "published": "2026-12-15T01:02:48",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 8,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/3684816528354531/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/1197912746023170/": {
+     "published": "2026-12-14T23:03:05",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 220,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1197912746023170/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/1202513179015090/": {
+     "published": "2026-12-14T21:06:05",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 239,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1202513179015090/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/2088287228550212/": {
+     "published": "2026-12-14T20:32:33",
+     "caption_prefix": "What would you need to know before trusting a golf gummy? I'm developing KYVO Energy and Focus Gummies around",
+     "views": 223,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/2088287228550212/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/1732911131614883/": {
+     "published": "2026-12-14T20:30:46",
+     "caption_prefix": "What would you need to know before trusting a golf gummy? I'm developing KYVO Energy and Focus Gummies around",
+     "views": 220,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1732911131614883/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/1107924222305445/": {
+     "published": "2026-12-14T15:32:38",
+     "caption_prefix": "You play golf a couple of times a month. You think about it every day. Somebody mentions Saturday and you",
+     "views": 193,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1107924222305445/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/1432401385640196/": {
+     "published": "2026-12-14T15:31:09",
+     "caption_prefix": "You play golf a couple of times a month. You think about it every day. Somebody mentions Saturday and you",
+     "views": 220,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1432401385640196/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/2267522380836997/": {
+     "published": "2026-12-13T20:32:01",
+     "caption_prefix": "Why gummies for golf? Because golf preparation has to be simple. Most golfers aren't showing up with a",
+     "views": 218,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/2267522380836997/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/2104552830238882/": {
+     "published": "2026-12-13T20:30:43",
+     "caption_prefix": "Why gummies for golf? Because golf preparation has to be simple. Most golfers aren't showing up with a",
+     "views": 185,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/2104552830238882/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/1878779759804558/": {
+     "published": "2026-12-13T15:33:35",
+     "caption_prefix": "Finish Strong is not a product claim. It's not me saying a gummy changes your game. It's not a promise that",
+     "views": 217,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1878779759804558/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
+    },
+    "https://www.facebook.com/reel/28909280342083101/": {
+     "published": "2026-12-13T15:30:49",
+     "caption_prefix": "Finish Strong is not a product claim. It's not me saying a gummy changes your game. It's not a promise that",
+     "views": 205,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/28909280342083101/",
+     "fetched_at": "2026-12-15T22:11:00-05:00"
     }
    }
   }
