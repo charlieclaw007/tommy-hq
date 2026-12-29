@@ -1,0 +1,1948 @@
+{
+ "pulled_at": "2026-12-29T07:16:00-05:00",
+ "klaviyo": {
+  "list_id": "QW44K9",
+  "list_name": "The Clubhouse",
+  "counts_note": "sum of rows named Early Access - Lander and The Clubhouse (same list, renamed)",
+  "metric_id": "XirFqY",
+  "profile_count": 574,
+  "first_bucket": "2026-12-06",
+  "last_bucket": "2026-12-30",
+  "counts": [
+   0,
+   0,
+   4,
+   3,
+   6,
+   1,
+   1,
+   2,
+   6,
+   4,
+   3,
+   2,
+   0,
+   1,
+   0,
+   0,
+   0,
+   2,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "metricool": {
+  "instagram": {
+   "evolution": {
+    "columns": [
+     "followers",
+     "views",
+     "posts",
+     "date"
+    ],
+    "rows": [
+     [
+      "4778.0",
+      "5896.0",
+      "8.0",
+      "20261210"
+     ],
+     [
+      "4826.0",
+      "75.0",
+      "2.0",
+      "20261221"
+     ],
+     [
+      "4780.0",
+      "3528.0",
+      "7.0",
+      "20261211"
+     ],
+     [
+      "4826.0",
+      "2209.0",
+      "5.0",
+      "20261222"
+     ],
+     [
+      "4826.0",
+      "185.0",
+      null,
+      "20261220"
+     ],
+     [
+      "4819.0",
+      "5682.0",
+      "10.0",
+      "20261216"
+     ],
+     [
+      "4771.0",
+      "5391.0",
+      "9.0",
+      "20261209"
+     ],
+     [
+      "4828.0",
+      "2928.0",
+      "6.0",
+      "20261218"
+     ],
+     [
+      "4822.0",
+      "33.0",
+      null,
+      "20261227"
+     ],
+     [
+      "4759.0",
+      "321.0",
+      "1.0",
+      "20261208"
+     ],
+     [
+      "4784.0",
+      "753.0",
+      "3.0",
+      "20261212"
+     ],
+     [
+      "4802.0",
+      "5068.0",
+      "4.0",
+      "20261214"
+     ],
+     [
+      "4823.0",
+      "3189.0",
+      "7.0",
+      "20261217"
+     ],
+     [
+      "4828.0",
+      "2036.0",
+      null,
+      "20261219"
+     ],
+     [
+      "4828.0",
+      "1417.0",
+      "4.0",
+      "20261223"
+     ],
+     [
+      "4826.0",
+      "46.0",
+      null,
+      "20261225"
+     ],
+     [
+      "4820.0",
+      "36.0",
+      null,
+      "20261228"
+     ],
+     [
+      "4787.0",
+      "1355.0",
+      "3.0",
+      "20261213"
+     ],
+     [
+      "4813.0",
+      "8049.0",
+      "13.0",
+      "20261215"
+     ],
+     [
+      "4827.0",
+      "847.0",
+      null,
+      "20261224"
+     ],
+     [
+      "4825.0",
+      "60.0",
+      null,
+      "20261226"
+     ]
+    ]
+   },
+   "posts": {
+    "columns": [
+     "published",
+     "caption_prefix",
+     "views",
+     "likes",
+     "comments",
+     "url"
+    ],
+    "rows": [
+     [
+      "20261223203149",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "900",
+      "20",
+      "0",
+      "https://www.instagram.com/reel/DhTfepCT3nK/"
+     ],
+     [
+      "20261223200536",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "538",
+      "2",
+      "0",
+      "https://www.instagram.com/reel/DhTces2PAkI/"
+     ],
+     [
+      "20261222213237",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "1384",
+      "19",
+      "0",
+      "https://www.instagram.com/reel/DhRBnnJqRkO/"
+     ],
+     [
+      "20261222210438",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "0",
+      "0",
+      "0",
+      "https://www.instagram.com/reel/DhQ-b9KporU/"
+     ],
+     [
+      "20261222203144",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "130",
+      "0",
+      "0",
+      "https://www.instagram.com/reel/DhQ6rSyTZBh/"
+     ],
+     [
+      "20261222200824",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "1202",
+      "20",
+      "0",
+      "https://www.instagram.com/reel/DhQ39_9IYgb/"
+     ],
+     [
+      "20261221213254",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "0",
+      "0",
+      "0",
+      "https://www.instagram.com/reel/DhOc2oUBBU6/"
+     ],
+     [
+      "20261221210602",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "0",
+      "0",
+      "0",
+      "https://www.instagram.com/reel/DhOZzayMjLG/"
+     ],
+     [
+      "20261218220557",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "169",
+      "0",
+      "0",
+      "https://www.instagram.com/reel/DhGyRzCRSLE/"
+     ],
+     [
+      "20261218213218",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "1214",
+      "11",
+      "0",
+      "https://www.instagram.com/reel/DhGubB9qkyZ/"
+     ],
+     [
+      "20261218210344",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "1279",
+      "31",
+      "0",
+      "https://www.instagram.com/reel/DhGrKaQpULF/"
+     ],
+     [
+      "20261218203222",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "1459",
+      "30",
+      "0",
+      "https://www.instagram.com/reel/DhGniryzKVg/"
+     ],
+     [
+      "20261218200727",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "517",
+      "7",
+      "0",
+      "https://www.instagram.com/reel/DhGkt2Su9Ts/"
+     ],
+     [
+      "20261218194519",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "139",
+      "0",
+      "0",
+      "https://www.instagram.com/reel/DhGiLeBhOcB/"
+     ],
+     [
+      "20261217220521",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "175",
+      "2",
+      "0",
+      "https://www.instagram.com/reel/DhENalpBuK7/"
+     ],
+     [
+      "20261217213157",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "394",
+      "3",
+      "0",
+      "https://www.instagram.com/reel/DhEJkNQhNrO/"
+     ],
+     [
+      "20261217210651",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "313",
+      "2",
+      "0",
+      "https://www.instagram.com/reel/DhEGs3pI0uX/"
+     ],
+     [
+      "20261217203321",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "371",
+      "7",
+      "0",
+      "https://www.instagram.com/reel/DhEC4sYhlEf/"
+     ],
+     [
+      "20261217200529",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "1194",
+      "28",
+      "1",
+      "https://www.instagram.com/reel/DhD_qvpBZ2z/"
+     ],
+     [
+      "20261217200525",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "173",
+      "0",
+      "0",
+      "https://www.instagram.com/reel/DhD_sGrKnL7/"
+     ],
+     [
+      "20261217153226",
+      "I'm building KYVO in public, one decision at a time. Clubhouse members see the decisions first and get a say",
+      "184",
+      "5",
+      "0",
+      "https://www.instagram.com/reel/DhDgbT3Cs3S/"
+     ],
+     [
+      "20261216220459",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "1189",
+      "23",
+      "0",
+      "https://www.instagram.com/reel/DhBoihcMI_C/"
+     ],
+     [
+      "20261216213235",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "1123",
+      "15",
+      "0",
+      "https://www.instagram.com/reel/DhBk2lLBNto/"
+     ],
+     [
+      "20261216210450",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "1216",
+      "19",
+      "0",
+      "https://www.instagram.com/reel/DhBhrAkqzQo/"
+     ],
+     [
+      "20261216203229",
+      "A casual round has never felt casual to you. It doesn't to me either. That's why I'm building KYVO. Comment",
+      "250",
+      "5",
+      "0",
+      "https://www.instagram.com/reel/DhBd96lsxA3/"
+     ],
+     [
+      "20261216203158",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "196",
+      "3",
+      "0",
+      "https://www.instagram.com/reel/DhBd746BIGW/"
+     ],
+     [
+      "20261216200602",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "1148",
+      "22",
+      "0",
+      "https://www.instagram.com/reel/DhBa6awhsyF/"
+     ],
+     [
+      "20261216153303",
+      "Nobody wants to decode a supplement label in a golf course parking lot. You came from work. You're unloading",
+      "188",
+      "2",
+      "0",
+      "https://www.instagram.com/reel/DhA7sXJCxw7/"
+     ],
+     [
+      "20261215224556",
+      "Comment CLUBHOUSE to get in before launch. Members see every decision first, and the founding member offer is",
+      "1342",
+      "22",
+      "3",
+      "https://www.instagram.com/reel/Dg_IeDxB0I_/"
+     ],
+     [
+      "20261215221557",
+      "Comment CLUBHOUSE to get in before launch. Members see every decision first, and the founding member offer is",
+      "1284",
+      "20",
+      "2",
+      "https://www.instagram.com/reel/Dg_FClNzDSp/"
+     ],
+     [
+      "20261215214613",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "1549",
+      "37",
+      "0",
+      "https://www.instagram.com/reel/Dg_Bm8PzO9h/"
+     ],
+     [
+      "20261215211616",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "1176",
+      "11",
+      "2",
+      "https://www.instagram.com/reel/Dg--LiMh35u/"
+     ],
+     [
+      "20261215204615",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "543",
+      "13",
+      "0",
+      "https://www.instagram.com/reel/Dg-6xGpzcKk/"
+     ],
+     [
+      "20261215203254",
+      "No time for the range all week. Somehow you've still taken 40 practice swings. No club. Just working on",
+      "278",
+      "6",
+      "0",
+      "https://www.instagram.com/reel/Dg-5OlmOS0T/"
+     ],
+     [
+      "20261215153244",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "1257",
+      "28",
+      "0",
+      "https://www.instagram.com/reel/Dg-W1khR6a3/"
+     ],
+     [
+      "20261215153233",
+      "When I think about KYVO, I think about an open trunk. Straight from work. Changing in the parking lot.",
+      "188",
+      "3",
+      "0",
+      "https://www.instagram.com/reel/Dg-W2DoSo6v/"
+     ],
+     [
+      "20261215050343",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "864",
+      "17",
+      "0",
+      "https://www.instagram.com/reel/Dg9O5W2hZNa/"
+     ],
+     [
+      "20261215010244",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "1360",
+      "43",
+      "0",
+      "https://www.instagram.com/reel/Dg8zUQztftl/"
+     ]
+    ]
+   }
+  },
+  "tiktok": {
+   "evolution": {
+    "columns": [
+     "followers",
+     "date"
+    ],
+    "rows": [
+     [
+      "209.0",
+      "20261213"
+     ],
+     [
+      "201.0",
+      "20261212"
+     ],
+     [
+      "231.0",
+      "20261215"
+     ],
+     [
+      "222.0",
+      "20261214"
+     ],
+     [
+      "150.0",
+      "20261209"
+     ],
+     [
+      "130.0",
+      "20261208"
+     ],
+     [
+      "178.0",
+      "20261211"
+     ],
+     [
+      "162.0",
+      "20261210"
+     ],
+     [
+      "269.0",
+      "20261221"
+     ],
+     [
+      "263.0",
+      "20261220"
+     ],
+     [
+      "291.0",
+      "20261223"
+     ],
+     [
+      "280.0",
+      "20261222"
+     ],
+     [
+      "250.0",
+      "20261217"
+     ],
+     [
+      "243.0",
+      "20261216"
+     ],
+     [
+      "260.0",
+      "20261219"
+     ],
+     [
+      "254.0",
+      "20261218"
+     ],
+     [
+      "341.0",
+      "20261228"
+     ],
+     [
+      "306.0",
+      "20261225"
+     ],
+     [
+      "300.0",
+      "20261224"
+     ],
+     [
+      "328.0",
+      "20261227"
+     ],
+     [
+      "316.0",
+      "20261226"
+     ]
+    ]
+   },
+   "evolution_2": {
+    "columns": [
+     "posts",
+     "views",
+     "date"
+    ],
+    "rows": [
+     [
+      "4.0",
+      "1179.0",
+      "20261210"
+     ],
+     [
+      "5.0",
+      "1037.0",
+      "20261221"
+     ],
+     [
+      "5.0",
+      "2527.0",
+      "20261211"
+     ],
+     [
+      "5.0",
+      "1251.0",
+      "20261222"
+     ],
+     [
+      "5.0",
+      "987.0",
+      "20261220"
+     ],
+     [
+      "5.0",
+      "1868.0",
+      "20261218"
+     ],
+     [
+      "1.0",
+      "345.0",
+      "20261229"
+     ],
+     [
+      "5.0",
+      "884.0",
+      "20261214"
+     ],
+     [
+      "6.0",
+      "1098.0",
+      "20261209"
+     ],
+     [
+      "5.0",
+      "5461.0",
+      "20261208"
+     ],
+     [
+      "5.0",
+      "997.0",
+      "20261219"
+     ],
+     [
+      "5.0",
+      "1127.0",
+      "20261225"
+     ],
+     [
+      "5.0",
+      "1060.0",
+      "20261216"
+     ],
+     [
+      "5.0",
+      "889.0",
+      "20261215"
+     ],
+     [
+      "5.0",
+      "1174.0",
+      "20261212"
+     ],
+     [
+      "6.0",
+      "1050.0",
+      "20261227"
+     ],
+     [
+      "5.0",
+      "979.0",
+      "20261223"
+     ],
+     [
+      "4.0",
+      "1502.0",
+      "20261226"
+     ],
+     [
+      "5.0",
+      "1198.0",
+      "20261217"
+     ],
+     [
+      "5.0",
+      "1023.0",
+      "20261213"
+     ],
+     [
+      "5.0",
+      "819.0",
+      "20261228"
+     ],
+     [
+      "5.0",
+      "1059.0",
+      "20261224"
+     ]
+    ]
+   },
+   "posts": {
+    "columns": [
+     "published",
+     "caption_prefix",
+     "views",
+     "likes",
+     "comments",
+     "url"
+    ],
+    "rows": [
+     [
+      "20261229010336",
+      "Not every golfer fits the beer league or the member-guest. The middle is home for a lot of us. Where do you",
+      "345",
+      "14",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7724525378710064415"
+     ],
+     [
+      "20261228230532",
+      "Life got busy and golf went quiet for a while. Coming back is allowed. What brought you back? #golf #golftok",
+      "217",
+      "6",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7724494921280818446"
+     ],
+     [
+      "20261228210358",
+      "It might not be your swing. The morning before the round counts too. Ever had a bad round you blamed on the",
+      "136",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7724463622080007438"
+     ],
+     [
+      "20261228170859",
+      "The comment I get most is some version of \"you're in my head.\" Turns out a lot of us are the same golfer. Tag",
+      "88",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7724403035857833246"
+     ],
+     [
+      "20261228150620",
+      "This is where KYVO gets built. Before work, after work and around family. DM me CLUBHOUSE to see the",
+      "119",
+      "4",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7724371356258733342"
+     ],
+     [
+      "20261228010305",
+      "Getting back into golf after time away. The clubs feel familiar, the first tee doesn't. How long were you",
+      "259",
+      "6",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7724154150056971551"
+     ],
+     [
+      "20261227230253",
+      "One round this week, so it's been planned, replanned and checked against three forecasts. #golf #golftok",
+      "14",
+      "0",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7724123170252360990"
+     ],
+     [
+      "20261227210330",
+      "Real rounds start late, run long and come after a full week. That's the round I'm building KYVO around. DM me",
+      "175",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7724092376129473806"
+     ],
+     [
+      "20261227170236",
+      "Is there a pre-round routine made for golf? That's the question I'm building KYVO around. DM me CLUBHOUSE to",
+      "115",
+      "0",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7724030286689733919"
+     ],
+     [
+      "20261227150618",
+      "The five-hour round. A group on every tee and a beverage cart you never saw. Longest round you've sat",
+      "326",
+      "20",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7724000281603673375"
+     ],
+     [
+      "20261227043034",
+      "Every golfer has a gas station order before the round. Coffee, something in foil and a drink you'll forget in",
+      "227",
+      "5",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7723836530464214302"
+     ],
+     [
+      "20261227010243",
+      "Rushed out the door or there with time to spare. You feel the difference standing over the ball on the first",
+      "193",
+      "14",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7723782952483605774"
+     ],
+     [
+      "20261226230441",
+      "How you slept, what you ate and how rushed you felt on the first tee are part of the round too. Not just your",
+      "419",
+      "15",
+      "1",
+      "https://www.tiktok.com/@kyvoperformance/video/7723752545922895117"
+     ],
+     [
+      "20261226210207",
+      "A round isn't a 45-minute lift. It's four-plus hours on the course. DM me CLUBHOUSE to see what I'm building",
+      "122",
+      "0",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7723720962469809439"
+     ],
+     [
+      "20261226150701",
+      "The window before the round gets less attention than any club in the bag. After a full week of work and kids,",
+      "181",
+      "7",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7723629380051782942"
+     ],
+     [
+      "20261226010230",
+      "First forecast check for Saturday's round: Tuesday. Be honest, how early do you start looking? #golf #golftok",
+      "780",
+      "42",
+      "2",
+      "https://www.tiktok.com/@kyvoperformance/video/7723411812909092110"
+     ],
+     [
+      "20261225230334",
+      "A round isn't a workout. It's a long day of walking, waiting and deciding, and that's what KYVO is being",
+      "124",
+      "0",
+      "1",
+      "https://www.tiktok.com/@kyvoperformance/video/7723381187925773598"
+     ],
+     [
+      "20261225210301",
+      "Friday night club cleaning. Still dirt in the wedge from last weekend. Who else uses the good towel for this?",
+      "627",
+      "27",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7723350099774016799"
+     ],
+     [
+      "20261225170546",
+      "Coffee before a round: yes, no or two? I'm paying attention while the Energy Gummies are in development.",
+      "165",
+      "3",
+      "1",
+      "https://www.tiktok.com/@kyvoperformance/video/7723288985451121950"
+     ],
+     [
+      "20261225150407",
+      "The alarm, the drive, the coffee, the walk from the lot. All of it is part of the round. #golf #golftok",
+      "163",
+      "4",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7723257567727668510"
+     ],
+     [
+      "20261225010307",
+      "Never heard of KYVO? Ask me anything about it below. If I don't have the answer yet, I'll tell you that too.",
+      "48",
+      "1",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7723040902196841742"
+     ],
+     [
+      "20261224230227",
+      "After a bad round: \"I'm done with golf.\" That night: swing videos. Next morning: tee time booked. How many",
+      "118",
+      "1",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7723009802888121630"
+     ],
+     [
+      "20261224210500",
+      "Same coffee stop, same rush to the first tee. A golf gummy still has to earn a spot in that routine. DM me",
+      "150",
+      "3",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7722979538178805022"
+     ],
+     [
+      "20261224170935",
+      "Three weather apps, a tee time confirmation and a camera roll full of fairways. What would your phone give",
+      "97",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7722918896524594462"
+     ],
+     [
+      "20261224150931",
+      "The swing videos that night. The tee time booked before bed. Golf takes up way more than four hours a week.",
+      "418",
+      "22",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7722887934545808671"
+     ],
+     [
+      "20261224010416",
+      "Who KYVO is for: the golfer with a job, a family and a tee time that took effort to protect. DM me CLUBHOUSE",
+      "276",
+      "11",
+      "1",
+      "https://www.tiktok.com/@kyvoperformance/video/7722670109533244703"
+     ],
+     [
+      "20261223230547",
+      "Fewer rounds than I used to play, and every one of them matters. I love being a dad and I love golf. It",
+      "274",
+      "5",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7722639556880747806"
+     ],
+     [
+      "20261223210249",
+      "The night before, the drive over, the five minutes in the lot. How much of your round happens before the",
+      "198",
+      "3",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7722607894440545567"
+     ],
+     [
+      "20261223170614",
+      "Not on tour. Not playing five days a week. When there's a tee time, it gets your full attention. That's a",
+      "186",
+      "11",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7722546911932206366"
+     ],
+     [
+      "20261223150722",
+      "Most of us don't have a pre-round routine. We have a parking lot scramble. Shoes, balls, tee time, cold",
+      "103",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7722516236021599518"
+     ],
+     [
+      "20261223010220",
+      "KYVO is being built around the pre-round, for golfers first. DM me CLUBHOUSE to get on the list before",
+      "218",
+      "11",
+      "1",
+      "https://www.tiktok.com/@kyvoperformance/video/7722298535076433182"
+     ],
+     [
+      "20261222230423",
+      "Golf is a different kind of day than the gym. Four-plus hours, a lot of standing and a lot of thinking.",
+      "138",
+      "1",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7722268147914427678"
+     ],
+     [
+      "20261222210345",
+      "The parking lot recap after a round might be the best part of golf. Who in your group keeps it going the",
+      "239",
+      "15",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7722237035313941773"
+     ],
+     [
+      "20261222170339",
+      "Pre-round routine: coffee and a prayer. Maybe a granola bar if the gas station cooperates. What's actually in",
+      "134",
+      "1",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7722175182579748127"
+     ],
+     [
+      "20261222150750",
+      "Not the range regular. Not the member-guest regular. The golfer with a job, a family and a public-course tee",
+      "590",
+      "28",
+      "1",
+      "https://www.tiktok.com/@kyvoperformance/video/7722145261677595935"
+     ],
+     [
+      "20261222010351",
+      "For years my golf pre-round was whatever was closest. Better than nothing isn't the same as made for golf. DM",
+      "150",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721927861199703326"
+     ],
+     [
+      "20261221230449",
+      "Tuesday: check the forecast. Thursday: clean the clubs. Friday: lay out the clothes. What's on your list",
+      "315",
+      "11",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721897192981531935"
+     ],
+     [
+      "20261221210252",
+      "Silent for four days. Then \"who's in Saturday\" and it's forty messages deep. Tag the one who always starts",
+      "91",
+      "3",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721865758350904606"
+     ],
+     [
+      "20261221171324",
+      "Serious Casual Golfers only. You play when life allows and care every time you do. Follow if you just felt",
+      "295",
+      "22",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721806618609880350"
+     ],
+     [
+      "20261221151008",
+      "The swing gets all the blame. The rushed morning and the skipped warm-up never get questioned. #golf #golftok",
+      "120",
+      "1",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721774851047902495"
+     ],
+     [
+      "20261221010339",
+      "A rough finish doesn't make you a bad golfer. Most of us show up to the course straight from a long week.",
+      "216",
+      "8",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721556722673913118"
+     ],
+     [
+      "20261220230211",
+      "Same club, same swing thought, different result. Which hole do you stop trusting the tee shot? #golf #golftok",
+      "198",
+      "1",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721525432817880351"
+     ],
+     [
+      "20261220210258",
+      "Every group has a two-putt rule. Every group argues about it on the first short one that matters. What's the",
+      "143",
+      "3",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721494691744599327"
+     ],
+     [
+      "20261220170723",
+      "What I'm actually building toward. It's bigger than a gummy. DM me CLUBHOUSE to be part of it before launch.",
+      "109",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721433984655166733"
+     ],
+     [
+      "20261220150617",
+      "Most golfers have a warm-up. Very few have a routine for the time between the car and the first tee. What's",
+      "379",
+      "22",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721402746049547551"
+     ],
+     [
+      "20261220010316",
+      "Three things I refuse to build into KYVO. Knowing what it won't be is how I decide what it will be. DM me",
+      "158",
+      "3",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721185507773926686"
+     ],
+     [
+      "20261219230403",
+      "You check the forecast five days out and clean your grooves the night before. \"Casual golfer\" never quite",
+      "385",
+      "22",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721154797537119518"
+     ],
+     [
+      "20261219210409",
+      "Somewhere around hole 14, every golfer runs the audit. What did I eat, how did I sleep, why did I skip the",
+      "164",
+      "5",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721123882899361055"
+     ],
+     [
+      "20261219170704",
+      "The 10 minutes before the first tee usually get left to chance. That's what I'm building KYVO around. DM me",
+      "136",
+      "1",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721062760771079454"
+     ],
+     [
+      "20261219150846",
+      "A round is four-plus hours of walking, waiting and deciding. Most of us get ready for it in four minutes.",
+      "127",
+      "1",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7721032257615547679"
+     ],
+     [
+      "20261219010408",
+      "Sometimes it isn't your swing. A rushed morning and no real pre-round routine count too. #golf #golftok",
+      "185",
+      "8",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7720814670545767693"
+     ],
+     [
+      "20261218230502",
+      "Three rules for Serious Casual Golfers. Watch to the end and tell me which one you'd add. #golf #golftok",
+      "1328",
+      "46",
+      "3",
+      "https://www.tiktok.com/@kyvoperformance/video/7720783972774497566"
+     ],
+     [
+      "20261218210401",
+      "Three reasons your scores haven't moved, said with love. Which one is you? #golf #golftok #weekendgolfer",
+      "91",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7720752788996623646"
+     ],
+     [
+      "20261218170419",
+      "Every golfer has one equipment story they're still not over. This is mine. What's yours? #golf #golftok",
+      "94",
+      "1",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7720690966050442526"
+     ],
+     [
+      "20261218150559",
+      "Are you a Serious Casual Golfer? You take the round seriously and fit it around a real life. That's the whole",
+      "93",
+      "2",
+      "1",
+      "https://www.tiktok.com/@kyvoperformance/video/7720660418213039391"
+     ],
+     [
+      "20261218010357",
+      "The calendar says you barely play. The amount you think about one round says otherwise. #golf #golftok",
+      "262",
+      "10",
+      "1",
+      "https://www.tiktok.com/@kyvoperformance/video/7720443501879561502"
+     ],
+     [
+      "20261217230546",
+      "Your handicap is the least interesting thing about you. The early tee time and the three-putt you still think",
+      "339",
+      "12",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7720413041480830222"
+     ],
+     [
+      "20261217210334",
+      "Other priorities come first now. You still care how you play. Both can be true. #golf #golftok #weekendgolfer",
+      "93",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7720381575665290526"
+     ],
+     [
+      "20261217170747",
+      "I said Saturday's round starts on Tuesday. You said I was wrong. Two weeks out, four weeks out. How early",
+      "255",
+      "13",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7720320813244615966"
+     ],
+     [
+      "20261217150629",
+      "You don't have to be a pro to take golf seriously. Honest count: how many rounds a month do you actually get?",
+      "269",
+      "5",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7720289552862137613"
+     ],
+     [
+      "20261217010423",
+      "Between work, family and everything else, you still got a tee time on the books. Why not show up ready for",
+      "242",
+      "6",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7720072547915615519"
+     ],
+     [
+      "20261216230346",
+      "Why KYVO is two gummies, not one. Energy and Focus are being developed separately so the caffeine is your",
+      "142",
+      "0",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7720041448359398687"
+     ],
+     [
+      "20261216210509",
+      "You made time for the round. That's the hard part. Showing up ready for it is the rest. Follow if a round is",
+      "160",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7720010874458492191"
+     ],
+     [
+      "20261216171118",
+      "Golf isn't my job. I still care how I play. That's why I'm building KYVO. DM me CLUBHOUSE if that's you too.",
+      "150",
+      "0",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7719950623117937951"
+     ],
+     [
+      "20261216150829",
+      "Out of the car, shoes on, bag on the cart, first tee. Whatever you take before golf has to fit that window.",
+      "420",
+      "13",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7719918960828878111"
+     ],
+     [
+      "20261216010309",
+      "I'm building KYVO for golfers who squeeze the round in around everything else and still care how they play.",
+      "188",
+      "2",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7719701115457080607"
+     ],
+     [
+      "20261215230548",
+      "Why a golf gummy and not another tub or can? It had to live in the bag and take ten seconds in the parking",
+      "34",
+      "0",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7719670866514087198"
+     ],
+     [
+      "20261215210501",
+      "Three things I've learned from the golfers who follow this page. Number three is the one I hear most. Send",
+      "211",
+      "3",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7719639757969460510"
+     ],
+     [
+      "20261215171019",
+      "What would you need to know before trusting a golf gummy? The ingredients? Why gummies? How much caffeine? I",
+      "262",
+      "5",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7719579200394448158"
+     ],
+     [
+      "20261215150751",
+      "What KYVO is actually building: a simpler pre-round. Most golfers have some kind of routine. It's just",
+      "141",
+      "3",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7719547684918463774"
+     ],
+     [
+      "20261215010254",
+      "Finish Strong is not a product claim. It's not a promise that golf gets easier. To me it's an attitude: you",
+      "241",
+      "4",
+      "0",
+      "https://www.tiktok.com/@kyvoperformance/video/7719329979447758111"
+     ]
+    ]
+   }
+  },
+  "facebook": {
+   "evolution": {
+    "columns": [
+     "followers",
+     "views",
+     "posts",
+     "date"
+    ],
+    "rows": [
+     [
+      "1598.0",
+      "1470.0",
+      "10.0",
+      "20261210"
+     ],
+     [
+      "1593.0",
+      "647.0",
+      "4.0",
+      "20261221"
+     ],
+     [
+      "1597.0",
+      "1447.0",
+      "9.0",
+      "20261211"
+     ],
+     [
+      "1594.0",
+      "1421.0",
+      "9.0",
+      "20261222"
+     ],
+     [
+      "1593.0",
+      "35.0",
+      null,
+      "20261220"
+     ],
+     [
+      "1595.0",
+      "1418.0",
+      "7.0",
+      "20261214"
+     ],
+     [
+      "1594.0",
+      "12.0",
+      null,
+      "20261225"
+     ],
+     [
+      "1594.0",
+      "1349.0",
+      "20.0",
+      "20261215"
+     ],
+     [
+      "1594.0",
+      "11.0",
+      null,
+      "20261226"
+     ],
+     [
+      "1596.0",
+      "936.0",
+      "5.0",
+      "20261212"
+     ],
+     [
+      "1594.0",
+      "1020.0",
+      "6.0",
+      "20261223"
+     ],
+     [
+      "1596.0",
+      "912.0",
+      "5.0",
+      "20261213"
+     ],
+     [
+      "1598.0",
+      "1594.0",
+      "11.0",
+      "20261209"
+     ],
+     [
+      "1594.0",
+      "17.0",
+      null,
+      "20261224"
+     ],
+     [
+      "1593.0",
+      "1228.0",
+      "16.0",
+      "20261216"
+     ],
+     [
+      "1594.0",
+      "10.0",
+      null,
+      "20261227"
+     ],
+     [
+      "1593.0",
+      "1251.0",
+      "14.0",
+      "20261217"
+     ],
+     [
+      "1594.0",
+      "5.0",
+      null,
+      "20261228"
+     ],
+     [
+      "1593.0",
+      "819.0",
+      "12.0",
+      "20261218"
+     ],
+     [
+      "1597.0",
+      "500.0",
+      "2.0",
+      "20261208"
+     ],
+     [
+      "1593.0",
+      "65.0",
+      null,
+      "20261219"
+     ]
+    ]
+   },
+   "posts": {
+    "columns": [
+     "published",
+     "caption_prefix",
+     "views",
+     "likes",
+     "url"
+    ],
+    "rows": [
+     [
+      "20261223203154",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "275",
+      "1",
+      "https://www.facebook.com/reel/1858244475075672/"
+     ],
+     [
+      "20261223203041",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "226",
+      "0",
+      "https://www.facebook.com/reel/1206086311869438/"
+     ],
+     [
+      "20261223200540",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "213",
+      "1",
+      "https://www.facebook.com/reel/1464584708715399/"
+     ],
+     [
+      "20261223200431",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "212",
+      "1",
+      "https://www.facebook.com/reel/1825320596260469/"
+     ],
+     [
+      "20261222213242",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "5",
+      "0",
+      "https://www.facebook.com/reel/1691020766392538/"
+     ],
+     [
+      "20261222213111",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "6",
+      "0",
+      "https://www.facebook.com/reel/1198900863073004/"
+     ],
+     [
+      "20261222210444",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "216",
+      "0",
+      "https://www.facebook.com/reel/1502856381800981/"
+     ],
+     [
+      "20261222210314",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "228",
+      "1",
+      "https://www.facebook.com/reel/2299895430957283/"
+     ],
+     [
+      "20261222203150",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "211",
+      "1",
+      "https://www.facebook.com/reel/1590270100829855/"
+     ],
+     [
+      "20261222203037",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "265",
+      "0",
+      "https://www.facebook.com/reel/1048445948304667/"
+     ],
+     [
+      "20261222200830",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "186",
+      "0",
+      "https://www.facebook.com/reel/1765898178281467/"
+     ],
+     [
+      "20261222200612",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "242",
+      "0",
+      "https://www.facebook.com/reel/946236571816524/"
+     ],
+     [
+      "20261221213301",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "296",
+      "1",
+      "https://www.facebook.com/reel/1820013222409954/"
+     ],
+     [
+      "20261221213057",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "253",
+      "0",
+      "https://www.facebook.com/reel/2663112690826548/"
+     ],
+     [
+      "20261221210608",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "13",
+      "0",
+      "https://www.facebook.com/reel/3090660327999356/"
+     ],
+     [
+      "20261221210453",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "65",
+      "1",
+      "https://www.facebook.com/reel/4657810447697471/"
+     ],
+     [
+      "20261218220602",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "7",
+      "0",
+      "https://www.facebook.com/reel/4763367790558678/"
+     ],
+     [
+      "20261218220454",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "4",
+      "0",
+      "https://www.facebook.com/reel/1025579147274164/"
+     ],
+     [
+      "20261218213221",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "2",
+      "0",
+      "https://www.facebook.com/reel/1792747588470125/"
+     ],
+     [
+      "20261218213056",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "2",
+      "0",
+      "https://www.facebook.com/reel/1484153100505532/"
+     ],
+     [
+      "20261218210348",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "2",
+      "0",
+      "https://www.facebook.com/reel/1527348002640691/"
+     ],
+     [
+      "20261218210227",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "1",
+      "0",
+      "https://www.facebook.com/reel/2691419951293221/"
+     ],
+     [
+      "20261218203226",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "19",
+      "0",
+      "https://www.facebook.com/reel/1952300779268981/"
+     ],
+     [
+      "20261218203038",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "257",
+      "0",
+      "https://www.facebook.com/reel/1009817351776040/"
+     ],
+     [
+      "20261218200731",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "58",
+      "0",
+      "https://www.facebook.com/reel/1176609038183669/"
+     ],
+     [
+      "20261218200622",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "233",
+      "1",
+      "https://www.facebook.com/reel/1845555763348880/"
+     ],
+     [
+      "20261218194523",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "7",
+      "0",
+      "https://www.facebook.com/reel/1117586057990546/"
+     ],
+     [
+      "20261218194344",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "196",
+      "0",
+      "https://www.facebook.com/reel/1851641325877126/"
+     ],
+     [
+      "20261217220525",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "6",
+      "0",
+      "https://www.facebook.com/reel/1175962625134048/"
+     ],
+     [
+      "20261217220411",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "4",
+      "0",
+      "https://www.facebook.com/reel/1374260181397363/"
+     ],
+     [
+      "20261217213203",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "3",
+      "0",
+      "https://www.facebook.com/reel/30363936503198703/"
+     ],
+     [
+      "20261217213035",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "3",
+      "0",
+      "https://www.facebook.com/reel/1876819186969893/"
+     ],
+     [
+      "20261217210657",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "1",
+      "0",
+      "https://www.facebook.com/reel/1168684276149958/"
+     ],
+     [
+      "20261217210446",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "2",
+      "0",
+      "https://www.facebook.com/reel/1378887297596531/"
+     ],
+     [
+      "20261217203326",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "4",
+      "0",
+      "https://www.facebook.com/reel/30397693616499573/"
+     ],
+     [
+      "20261217203114",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "3",
+      "0",
+      "https://www.facebook.com/reel/3741103412712610/"
+     ],
+     [
+      "20261217200535",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "199",
+      "1",
+      "https://www.facebook.com/reel/1467883671639022/"
+     ],
+     [
+      "20261217200529",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "271",
+      "0",
+      "https://www.facebook.com/reel/1179722731234895/"
+     ],
+     [
+      "20261217200410",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "288",
+      "1",
+      "https://www.facebook.com/reel/1161920106687513/"
+     ],
+     [
+      "20261217200408",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "1",
+      "0",
+      "https://www.facebook.com/reel/1002300685950282/"
+     ],
+     [
+      "20261217153233",
+      "I'm building KYVO in public, one decision at a time. Clubhouse members see the decisions first and get a say",
+      "191",
+      "0",
+      "https://www.facebook.com/reel/1488323543414385/"
+     ],
+     [
+      "20261217153101",
+      "I'm building KYVO in public, one decision at a time. Clubhouse members see the decisions first and get a say",
+      "186",
+      "0",
+      "https://www.facebook.com/reel/1107179719022914/"
+     ],
+     [
+      "20261216220451",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "6",
+      "0",
+      "https://www.facebook.com/reel/1504501931637684/"
+     ],
+     [
+      "20261216220327",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "4",
+      "0",
+      "https://www.facebook.com/reel/1504221438492226/"
+     ],
+     [
+      "20261216213240",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "1",
+      "0",
+      "https://www.facebook.com/reel/2156612381662846/"
+     ],
+     [
+      "20261216213058",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "2",
+      "0",
+      "https://www.facebook.com/reel/4736384510011559/"
+     ],
+     [
+      "20261216210455",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "1",
+      "0",
+      "https://www.facebook.com/reel/1154190937524050/"
+     ],
+     [
+      "20261216210316",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "4",
+      "0",
+      "https://www.facebook.com/reel/1204171925622913/"
+     ],
+     [
+      "20261216203236",
+      "A casual round has never felt casual to you. It doesn't to me either. That's why I'm building KYVO. Comment",
+      "3",
+      "0",
+      "https://www.facebook.com/reel/1192565103332265/"
+     ],
+     [
+      "20261216203204",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "3",
+      "0",
+      "https://www.facebook.com/reel/1921144985535576/"
+     ],
+     [
+      "20261216203050",
+      "A casual round has never felt casual to you. It doesn't to me either. That's why I'm building KYVO. Comment",
+      "224",
+      "1",
+      "https://www.facebook.com/reel/1139151848924238/"
+     ],
+     [
+      "20261216203041",
+      "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+      "208",
+      "0",
+      "https://www.facebook.com/reel/4606044432944890/"
+     ],
+     [
+      "20261216200607",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "213",
+      "0",
+      "https://www.facebook.com/reel/1152303550734621/"
+     ],
+     [
+      "20261216200412",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "218",
+      "1",
+      "https://www.facebook.com/reel/1412450647440974/"
+     ],
+     [
+      "20261216153259",
+      "Nobody wants to decode a supplement label in a golf course parking lot. You came from work. You're unloading",
+      "189",
+      "0",
+      "https://www.facebook.com/reel/2275438863012494/"
+     ],
+     [
+      "20261216153134",
+      "Nobody wants to decode a supplement label in a golf course parking lot. You came from work. You're unloading",
+      "89",
+      "0",
+      "https://www.facebook.com/reel/1462114549240025/"
+     ],
+     [
+      "20261215224601",
+      "Comment CLUBHOUSE to get in before launch. Members see every decision first, and the founding member offer is",
+      "6",
+      "0",
+      "https://www.facebook.com/reel/1863860088082052/"
+     ],
+     [
+      "20261215224523",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "4",
+      "0",
+      "https://www.facebook.com/reel/1545871400733314/"
+     ],
+     [
+      "20261215221601",
+      "Comment CLUBHOUSE to get in before launch. Members see every decision first, and the founding member offer is",
+      "2",
+      "0",
+      "https://www.facebook.com/reel/1839503148177591/"
+     ],
+     [
+      "20261215221524",
+      "Comment CLUBHOUSE to get in before launch. Members see every decision first, and the founding member offer is",
+      "2",
+      "0",
+      "https://www.facebook.com/reel/1914812799933987/"
+     ],
+     [
+      "20261215214617",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "2",
+      "0",
+      "https://www.facebook.com/reel/1970040377707779/"
+     ],
+     [
+      "20261215214524",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "1",
+      "0",
+      "https://www.facebook.com/reel/1152040731017353/"
+     ],
+     [
+      "20261215211621",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "1",
+      "0",
+      "https://www.facebook.com/reel/1178914707983432/"
+     ],
+     [
+      "20261215211527",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "2",
+      "0",
+      "https://www.facebook.com/reel/1073111412468169/"
+     ],
+     [
+      "20261215204619",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "2",
+      "0",
+      "https://www.facebook.com/reel/2086551208729241/"
+     ],
+     [
+      "20261215204526",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "227",
+      "0",
+      "https://www.facebook.com/reel/3017536171930244/"
+     ],
+     [
+      "20261215203300",
+      "No time for the range all week. Somehow you've still taken 40 practice swings. No club. Just working on",
+      "212",
+      "0",
+      "https://www.facebook.com/reel/1848007109662291/"
+     ],
+     [
+      "20261215203044",
+      "No time for the range all week. Somehow you've still taken 40 practice swings. No club. Just working on",
+      "193",
+      "3",
+      "https://www.facebook.com/reel/2269401150285523/"
+     ],
+     [
+      "20261215153237",
+      "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+      "201",
+      "0",
+      "https://www.facebook.com/reel/2261337917820400/"
+     ],
+     [
+      "20261215153229",
+      "When I think about KYVO, I think about an open trunk. Straight from work. Changing in the parking lot.",
+      "190",
+      "0",
+      "https://www.facebook.com/reel/1795973608151736/"
+     ],
+     [
+      "20261215153059",
+      "When I think about KYVO, I think about an open trunk. Straight from work. Changing in the parking lot.",
+      "199",
+      "0",
+      "https://www.facebook.com/reel/1513945287315265/"
+     ],
+     [
+      "20261215050350",
+      "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+      "5",
+      "0",
+      "https://www.facebook.com/reel/1655565805555654/"
+     ],
+     [
+      "20261215010248",
+      "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+      "8",
+      "0",
+      "https://www.facebook.com/reel/3684816528354531/"
+     ]
+    ]
+   }
+  }
+ }
+}

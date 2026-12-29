@@ -37,8 +37,10 @@ Read-only calls only. Never use sample, estimated or placeholder values.
    - `query_metric_aggregates`: metric `XirFqY`, measurement `count`, interval `day`,
      by `List`, timezone `America/New_York`, filter
      `greater-or-equal(datetime,<FROM minus 1 day>T00:00:00)` and
-     `less-than(datetime,<TO plus 2 days>T00:00:00)`. Use the row for
-     "Early Access - Lander". `first_bucket` and `last_bucket` are the Eastern dates
+     `less-than(datetime,<TO plus 2 days>T00:00:00)`. List QW44K9 was renamed
+     from "Early Access - Lander" to "The Clubhouse" in Dec 2026 and events keep the name
+     they were recorded under, so add the rows for both names day by day. Confirm the
+     current name with `get_list`. Ignore other lists. `first_bucket` and `last_bucket` are the Eastern dates
      of the first and last entries in `dates`. The merge drops the first bucket
      because the UTC filter only partly covers it.
 

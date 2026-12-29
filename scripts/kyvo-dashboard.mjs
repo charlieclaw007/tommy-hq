@@ -29,7 +29,7 @@ const CONFIG = {
   timezone: 'America/New_York',
   metricool_brand_id: 6938732,
   goals: { clubhouse_members: 1000, instagram_followers: 5000 },
-  klaviyo: { list_id: 'QW44K9', list_name: 'Early Access - Lander', signup_metric_id: 'XirFqY' },
+  klaviyo: { list_id: 'QW44K9', list_name: 'The Clubhouse, named Early Access - Lander until Dec 2026', signup_metric_id: 'XirFqY' },
   metric_ids: {
     instagram: {
       followers: 'IGEV01', views: 'IGEV05', posts: 'IGEV37',

@@ -9,7 +9,7 @@
   },
   "klaviyo": {
    "list_id": "QW44K9",
-   "list_name": "Early Access - Lander",
+   "list_name": "The Clubhouse, named Early Access - Lander until Dec 2026",
    "signup_metric_id": "XirFqY"
   },
   "metric_ids": {
@@ -35,7 +35,7 @@
   "connected_on": {
    "tiktok": "2026-11-27"
   },
-  "as_of": "2026-12-16T19:12:00-05:00",
+  "as_of": "2026-12-29T07:16:00-05:00",
   "runs": [
    {
     "pulled_at": "2026-12-05T06:47:00-05:00",
@@ -56,6 +56,10 @@
    {
     "pulled_at": "2026-12-16T19:12:00-05:00",
     "file": "data/kyvo_pulls/2026-12-16.json"
+   },
+   {
+    "pulled_at": "2026-12-29T07:16:00-05:00",
+    "file": "data/kyvo_pulls/2026-12-29.json"
    }
   ]
  },
@@ -65,7 +69,8 @@
    "2026-12-10": 556,
    "2026-12-13": 564,
    "2026-12-15": 575,
-   "2026-12-16": 576
+   "2026-12-16": 576,
+   "2026-12-29": 574
   },
   "new_by_day": {
    "2026-09-14": 1,
@@ -161,7 +166,20 @@
    "2026-12-13": 2,
    "2026-12-14": 6,
    "2026-12-15": 4,
-   "2026-12-16": 1
+   "2026-12-16": 3,
+   "2026-12-17": 2,
+   "2026-12-18": 0,
+   "2026-12-19": 1,
+   "2026-12-20": 0,
+   "2026-12-21": 0,
+   "2026-12-22": 0,
+   "2026-12-23": 2,
+   "2026-12-24": 1,
+   "2026-12-25": 1,
+   "2026-12-26": 0,
+   "2026-12-27": 0,
+   "2026-12-28": 0,
+   "2026-12-29": 0
   }
  },
  "platforms": {
@@ -600,10 +618,65 @@
     "2026-12-15": {
      "posts": 13,
      "followers": 4813,
-     "views": 7079
+     "views": 8049
     },
     "2026-12-16": {
-     "posts": 1
+     "posts": 10,
+     "followers": 4819,
+     "views": 5682
+    },
+    "2026-12-17": {
+     "followers": 4823,
+     "views": 3189,
+     "posts": 7
+    },
+    "2026-12-18": {
+     "followers": 4828,
+     "views": 2928,
+     "posts": 6
+    },
+    "2026-12-19": {
+     "followers": 4828,
+     "views": 2036
+    },
+    "2026-12-20": {
+     "followers": 4826,
+     "views": 185
+    },
+    "2026-12-21": {
+     "followers": 4826,
+     "views": 75,
+     "posts": 2
+    },
+    "2026-12-22": {
+     "followers": 4826,
+     "views": 2209,
+     "posts": 5
+    },
+    "2026-12-23": {
+     "followers": 4828,
+     "views": 1417,
+     "posts": 4
+    },
+    "2026-12-24": {
+     "followers": 4827,
+     "views": 847
+    },
+    "2026-12-25": {
+     "followers": 4826,
+     "views": 46
+    },
+    "2026-12-26": {
+     "followers": 4825,
+     "views": 60
+    },
+    "2026-12-27": {
+     "followers": 4822,
+     "views": 33
+    },
+    "2026-12-28": {
+     "followers": 4820,
+     "views": 36
     }
    },
    "posts": {
@@ -1082,7 +1155,7 @@
      "likes": 17,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg9O5W2hZNa/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.instagram.com/reel/Dg8zUQztftl/": {
      "published": "2026-12-15T01:02:44",
@@ -1091,7 +1164,7 @@
      "likes": 43,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg8zUQztftl/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.instagram.com/reel/Dg8loXshY-c/": {
      "published": "2026-12-14T23:02:59",
@@ -1150,74 +1223,326 @@
     "https://www.instagram.com/reel/Dg_IeDxB0I_/": {
      "published": "2026-12-15T22:45:56",
      "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members see every decision first, and the founding member offer is",
-     "views": 334,
-     "likes": 5,
-     "comments": 0,
+     "views": 1342,
+     "likes": 22,
+     "comments": 3,
      "url": "https://www.instagram.com/reel/Dg_IeDxB0I_/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.instagram.com/reel/Dg_FClNzDSp/": {
      "published": "2026-12-15T22:15:57",
      "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members see every decision first, and the founding member offer is",
-     "views": 1271,
+     "views": 1284,
      "likes": 20,
      "comments": 2,
      "url": "https://www.instagram.com/reel/Dg_FClNzDSp/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.instagram.com/reel/Dg_Bm8PzO9h/": {
      "published": "2026-12-15T21:46:13",
      "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
-     "views": 1501,
-     "likes": 34,
+     "views": 1549,
+     "likes": 37,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg_Bm8PzO9h/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.instagram.com/reel/Dg--LiMh35u/": {
      "published": "2026-12-15T21:16:16",
      "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
-     "views": 721,
-     "likes": 6,
+     "views": 1176,
+     "likes": 11,
      "comments": 2,
      "url": "https://www.instagram.com/reel/Dg--LiMh35u/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.instagram.com/reel/Dg-6xGpzcKk/": {
      "published": "2026-12-15T20:46:15",
      "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
-     "views": 277,
-     "likes": 7,
+     "views": 543,
+     "likes": 13,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg-6xGpzcKk/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.instagram.com/reel/Dg-5OlmOS0T/": {
      "published": "2026-12-15T20:32:54",
      "caption_prefix": "No time for the range all week. Somehow you've still taken 40 practice swings. No club. Just working on",
-     "views": 205,
-     "likes": 5,
+     "views": 278,
+     "likes": 6,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg-5OlmOS0T/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.instagram.com/reel/Dg-W1khR6a3/": {
      "published": "2026-12-15T15:32:44",
      "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
-     "views": 1255,
+     "views": 1257,
      "likes": 28,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg-W1khR6a3/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.instagram.com/reel/Dg-W2DoSo6v/": {
      "published": "2026-12-15T15:32:33",
      "caption_prefix": "When I think about KYVO, I think about an open trunk. Straight from work. Changing in the parking lot.",
-     "views": 156,
+     "views": 188,
      "likes": 3,
      "comments": 0,
      "url": "https://www.instagram.com/reel/Dg-W2DoSo6v/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhTfepCT3nK/": {
+     "published": "2026-12-23T20:31:49",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 900,
+     "likes": 20,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhTfepCT3nK/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhTces2PAkI/": {
+     "published": "2026-12-23T20:05:36",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 538,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhTces2PAkI/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhRBnnJqRkO/": {
+     "published": "2026-12-22T21:32:37",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 1384,
+     "likes": 19,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhRBnnJqRkO/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhQ-b9KporU/": {
+     "published": "2026-12-22T21:04:38",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhQ-b9KporU/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhQ6rSyTZBh/": {
+     "published": "2026-12-22T20:31:44",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 130,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhQ6rSyTZBh/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhQ39_9IYgb/": {
+     "published": "2026-12-22T20:08:24",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 1202,
+     "likes": 20,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhQ39_9IYgb/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhOc2oUBBU6/": {
+     "published": "2026-12-21T21:32:54",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhOc2oUBBU6/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhOZzayMjLG/": {
+     "published": "2026-12-21T21:06:02",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 0,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhOZzayMjLG/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhGyRzCRSLE/": {
+     "published": "2026-12-18T22:05:57",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 169,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhGyRzCRSLE/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhGubB9qkyZ/": {
+     "published": "2026-12-18T21:32:18",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 1214,
+     "likes": 11,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhGubB9qkyZ/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhGrKaQpULF/": {
+     "published": "2026-12-18T21:03:44",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 1279,
+     "likes": 31,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhGrKaQpULF/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhGniryzKVg/": {
+     "published": "2026-12-18T20:32:22",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 1459,
+     "likes": 30,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhGniryzKVg/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhGkt2Su9Ts/": {
+     "published": "2026-12-18T20:07:27",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 517,
+     "likes": 7,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhGkt2Su9Ts/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhGiLeBhOcB/": {
+     "published": "2026-12-18T19:45:19",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 139,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhGiLeBhOcB/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhENalpBuK7/": {
+     "published": "2026-12-17T22:05:21",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 175,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhENalpBuK7/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhEJkNQhNrO/": {
+     "published": "2026-12-17T21:31:57",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 394,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhEJkNQhNrO/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhEGs3pI0uX/": {
+     "published": "2026-12-17T21:06:51",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 313,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhEGs3pI0uX/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhEC4sYhlEf/": {
+     "published": "2026-12-17T20:33:21",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 371,
+     "likes": 7,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhEC4sYhlEf/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhD_qvpBZ2z/": {
+     "published": "2026-12-17T20:05:29",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 1194,
+     "likes": 28,
+     "comments": 1,
+     "url": "https://www.instagram.com/reel/DhD_qvpBZ2z/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhD_sGrKnL7/": {
+     "published": "2026-12-17T20:05:25",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 173,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhD_sGrKnL7/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhDgbT3Cs3S/": {
+     "published": "2026-12-17T15:32:26",
+     "caption_prefix": "I'm building KYVO in public, one decision at a time. Clubhouse members see the decisions first and get a say",
+     "views": 184,
+     "likes": 5,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhDgbT3Cs3S/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhBoihcMI_C/": {
+     "published": "2026-12-16T22:04:59",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 1189,
+     "likes": 23,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhBoihcMI_C/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhBk2lLBNto/": {
+     "published": "2026-12-16T21:32:35",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 1123,
+     "likes": 15,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhBk2lLBNto/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhBhrAkqzQo/": {
+     "published": "2026-12-16T21:04:50",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 1216,
+     "likes": 19,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhBhrAkqzQo/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhBd96lsxA3/": {
+     "published": "2026-12-16T20:32:29",
+     "caption_prefix": "A casual round has never felt casual to you. It doesn't to me either. That's why I'm building KYVO. Comment",
+     "views": 250,
+     "likes": 5,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhBd96lsxA3/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhBd746BIGW/": {
+     "published": "2026-12-16T20:31:58",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 196,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhBd746BIGW/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhBa6awhsyF/": {
+     "published": "2026-12-16T20:06:02",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 1148,
+     "likes": 22,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhBa6awhsyF/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.instagram.com/reel/DhA7sXJCxw7/": {
+     "published": "2026-12-16T15:33:03",
+     "caption_prefix": "Nobody wants to decode a supplement label in a golf course parking lot. You came from work. You're unloading",
+     "views": 188,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.instagram.com/reel/DhA7sXJCxw7/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     }
    }
   },
@@ -1279,46 +1604,111 @@
     "2026-12-08": {
      "followers": 130,
      "posts": 5,
-     "views": 3209
+     "views": 5461
     },
     "2026-12-09": {
      "followers": 150,
      "posts": 6,
-     "views": 1079
+     "views": 1098
     },
     "2026-12-10": {
      "posts": 4,
-     "views": 1174,
+     "views": 1179,
      "followers": 162
     },
     "2026-12-11": {
      "followers": 178,
      "posts": 5,
-     "views": 2318
+     "views": 2527
     },
     "2026-12-12": {
      "followers": 201,
      "posts": 5,
-     "views": 1168
+     "views": 1174
     },
     "2026-12-13": {
      "posts": 5,
-     "views": 1014,
+     "views": 1023,
      "followers": 209
     },
     "2026-12-14": {
      "followers": 222,
      "posts": 5,
-     "views": 871
+     "views": 884
     },
     "2026-12-15": {
      "posts": 5,
-     "views": 715,
+     "views": 889,
      "followers": 231
     },
     "2026-12-16": {
+     "posts": 5,
+     "views": 1060,
+     "followers": 243
+    },
+    "2026-12-17": {
+     "followers": 250,
+     "posts": 5,
+     "views": 1198
+    },
+    "2026-12-18": {
+     "followers": 254,
+     "posts": 5,
+     "views": 1868
+    },
+    "2026-12-19": {
+     "followers": 260,
+     "posts": 5,
+     "views": 997
+    },
+    "2026-12-20": {
+     "followers": 263,
+     "posts": 5,
+     "views": 987
+    },
+    "2026-12-21": {
+     "followers": 269,
+     "posts": 5,
+     "views": 1037
+    },
+    "2026-12-22": {
+     "followers": 280,
+     "posts": 5,
+     "views": 1251
+    },
+    "2026-12-23": {
+     "followers": 291,
+     "posts": 5,
+     "views": 979
+    },
+    "2026-12-24": {
+     "followers": 300,
+     "posts": 5,
+     "views": 1059
+    },
+    "2026-12-25": {
+     "followers": 306,
+     "posts": 5,
+     "views": 1127
+    },
+    "2026-12-26": {
+     "followers": 316,
+     "posts": 4,
+     "views": 1502
+    },
+    "2026-12-27": {
+     "followers": 328,
+     "posts": 6,
+     "views": 1050
+    },
+    "2026-12-28": {
+     "followers": 341,
+     "posts": 5,
+     "views": 819
+    },
+    "2026-12-29": {
      "posts": 1,
-     "views": 136
+     "views": 345
     }
    },
    "posts": {
@@ -2009,11 +2399,11 @@
     "https://www.tiktok.com/@kyvoperformance/video/7719329979447758111": {
      "published": "2026-12-15T01:02:54",
      "caption_prefix": "Finish Strong is not a product claim. It's not a promise that golf gets easier. To me it's an attitude: you",
-     "views": 161,
-     "likes": 2,
+     "views": 241,
+     "likes": 4,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7719329979447758111",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7719299453361999134": {
      "published": "2026-12-14T23:04:28",
@@ -2099,47 +2489,632 @@
     "https://www.tiktok.com/@kyvoperformance/video/7719701115457080607": {
      "published": "2026-12-16T01:03:09",
      "caption_prefix": "I'm building KYVO for golfers who squeeze the round in around everything else and still care how they play.",
-     "views": 136,
-     "likes": 0,
+     "views": 188,
+     "likes": 2,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7719701115457080607",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7719670866514087198": {
      "published": "2026-12-15T23:05:48",
      "caption_prefix": "Why a golf gummy and not another tub or can? It had to live in the bag and take ten seconds in the parking",
-     "views": 32,
+     "views": 34,
      "likes": 0,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7719670866514087198",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7719639757969460510": {
      "published": "2026-12-15T21:05:01",
      "caption_prefix": "Three things I've learned from the golfers who follow this page. Number three is the one I hear most. Send",
-     "views": 182,
-     "likes": 2,
+     "views": 211,
+     "likes": 3,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7719639757969460510",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7719579200394448158": {
      "published": "2026-12-15T17:10:19",
      "caption_prefix": "What would you need to know before trusting a golf gummy? The ingredients? Why gummies? How much caffeine? I",
-     "views": 225,
-     "likes": 4,
+     "views": 262,
+     "likes": 5,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7719579200394448158",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.tiktok.com/@kyvoperformance/video/7719547684918463774": {
      "published": "2026-12-15T15:07:51",
      "caption_prefix": "What KYVO is actually building: a simpler pre-round. Most golfers have some kind of routine. It's just",
-     "views": 115,
-     "likes": 1,
+     "views": 141,
+     "likes": 3,
      "comments": 0,
      "url": "https://www.tiktok.com/@kyvoperformance/video/7719547684918463774",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7724525378710064415": {
+     "published": "2026-12-29T01:03:36",
+     "caption_prefix": "Not every golfer fits the beer league or the member-guest. The middle is home for a lot of us. Where do you",
+     "views": 345,
+     "likes": 14,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7724525378710064415",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7724494921280818446": {
+     "published": "2026-12-28T23:05:32",
+     "caption_prefix": "Life got busy and golf went quiet for a while. Coming back is allowed. What brought you back? #golf #golftok",
+     "views": 217,
+     "likes": 6,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7724494921280818446",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7724463622080007438": {
+     "published": "2026-12-28T21:03:58",
+     "caption_prefix": "It might not be your swing. The morning before the round counts too. Ever had a bad round you blamed on the",
+     "views": 136,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7724463622080007438",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7724403035857833246": {
+     "published": "2026-12-28T17:08:59",
+     "caption_prefix": "The comment I get most is some version of \"you're in my head.\" Turns out a lot of us are the same golfer. Tag",
+     "views": 88,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7724403035857833246",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7724371356258733342": {
+     "published": "2026-12-28T15:06:20",
+     "caption_prefix": "This is where KYVO gets built. Before work, after work and around family. DM me CLUBHOUSE to see the",
+     "views": 119,
+     "likes": 4,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7724371356258733342",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7724154150056971551": {
+     "published": "2026-12-28T01:03:05",
+     "caption_prefix": "Getting back into golf after time away. The clubs feel familiar, the first tee doesn't. How long were you",
+     "views": 259,
+     "likes": 6,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7724154150056971551",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7724123170252360990": {
+     "published": "2026-12-27T23:02:53",
+     "caption_prefix": "One round this week, so it's been planned, replanned and checked against three forecasts. #golf #golftok",
+     "views": 14,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7724123170252360990",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7724092376129473806": {
+     "published": "2026-12-27T21:03:30",
+     "caption_prefix": "Real rounds start late, run long and come after a full week. That's the round I'm building KYVO around. DM me",
+     "views": 175,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7724092376129473806",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7724030286689733919": {
+     "published": "2026-12-27T17:02:36",
+     "caption_prefix": "Is there a pre-round routine made for golf? That's the question I'm building KYVO around. DM me CLUBHOUSE to",
+     "views": 115,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7724030286689733919",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7724000281603673375": {
+     "published": "2026-12-27T15:06:18",
+     "caption_prefix": "The five-hour round. A group on every tee and a beverage cart you never saw. Longest round you've sat",
+     "views": 326,
+     "likes": 20,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7724000281603673375",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723836530464214302": {
+     "published": "2026-12-27T04:30:34",
+     "caption_prefix": "Every golfer has a gas station order before the round. Coffee, something in foil and a drink you'll forget in",
+     "views": 227,
+     "likes": 5,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723836530464214302",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723782952483605774": {
+     "published": "2026-12-27T01:02:43",
+     "caption_prefix": "Rushed out the door or there with time to spare. You feel the difference standing over the ball on the first",
+     "views": 193,
+     "likes": 14,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723782952483605774",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723752545922895117": {
+     "published": "2026-12-26T23:04:41",
+     "caption_prefix": "How you slept, what you ate and how rushed you felt on the first tee are part of the round too. Not just your",
+     "views": 419,
+     "likes": 15,
+     "comments": 1,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723752545922895117",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723720962469809439": {
+     "published": "2026-12-26T21:02:07",
+     "caption_prefix": "A round isn't a 45-minute lift. It's four-plus hours on the course. DM me CLUBHOUSE to see what I'm building",
+     "views": 122,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723720962469809439",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723629380051782942": {
+     "published": "2026-12-26T15:07:01",
+     "caption_prefix": "The window before the round gets less attention than any club in the bag. After a full week of work and kids,",
+     "views": 181,
+     "likes": 7,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723629380051782942",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723411812909092110": {
+     "published": "2026-12-26T01:02:30",
+     "caption_prefix": "First forecast check for Saturday's round: Tuesday. Be honest, how early do you start looking? #golf #golftok",
+     "views": 780,
+     "likes": 42,
+     "comments": 2,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723411812909092110",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723381187925773598": {
+     "published": "2026-12-25T23:03:34",
+     "caption_prefix": "A round isn't a workout. It's a long day of walking, waiting and deciding, and that's what KYVO is being",
+     "views": 124,
+     "likes": 0,
+     "comments": 1,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723381187925773598",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723350099774016799": {
+     "published": "2026-12-25T21:03:01",
+     "caption_prefix": "Friday night club cleaning. Still dirt in the wedge from last weekend. Who else uses the good towel for this?",
+     "views": 627,
+     "likes": 27,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723350099774016799",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723288985451121950": {
+     "published": "2026-12-25T17:05:46",
+     "caption_prefix": "Coffee before a round: yes, no or two? I'm paying attention while the Energy Gummies are in development.",
+     "views": 165,
+     "likes": 3,
+     "comments": 1,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723288985451121950",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723257567727668510": {
+     "published": "2026-12-25T15:04:07",
+     "caption_prefix": "The alarm, the drive, the coffee, the walk from the lot. All of it is part of the round. #golf #golftok",
+     "views": 163,
+     "likes": 4,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723257567727668510",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723040902196841742": {
+     "published": "2026-12-25T01:03:07",
+     "caption_prefix": "Never heard of KYVO? Ask me anything about it below. If I don't have the answer yet, I'll tell you that too.",
+     "views": 48,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723040902196841742",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7723009802888121630": {
+     "published": "2026-12-24T23:02:27",
+     "caption_prefix": "After a bad round: \"I'm done with golf.\" That night: swing videos. Next morning: tee time booked. How many",
+     "views": 118,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7723009802888121630",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722979538178805022": {
+     "published": "2026-12-24T21:05:00",
+     "caption_prefix": "Same coffee stop, same rush to the first tee. A golf gummy still has to earn a spot in that routine. DM me",
+     "views": 150,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722979538178805022",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722918896524594462": {
+     "published": "2026-12-24T17:09:35",
+     "caption_prefix": "Three weather apps, a tee time confirmation and a camera roll full of fairways. What would your phone give",
+     "views": 97,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722918896524594462",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722887934545808671": {
+     "published": "2026-12-24T15:09:31",
+     "caption_prefix": "The swing videos that night. The tee time booked before bed. Golf takes up way more than four hours a week.",
+     "views": 418,
+     "likes": 22,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722887934545808671",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722670109533244703": {
+     "published": "2026-12-24T01:04:16",
+     "caption_prefix": "Who KYVO is for: the golfer with a job, a family and a tee time that took effort to protect. DM me CLUBHOUSE",
+     "views": 276,
+     "likes": 11,
+     "comments": 1,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722670109533244703",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722639556880747806": {
+     "published": "2026-12-23T23:05:47",
+     "caption_prefix": "Fewer rounds than I used to play, and every one of them matters. I love being a dad and I love golf. It",
+     "views": 274,
+     "likes": 5,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722639556880747806",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722607894440545567": {
+     "published": "2026-12-23T21:02:49",
+     "caption_prefix": "The night before, the drive over, the five minutes in the lot. How much of your round happens before the",
+     "views": 198,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722607894440545567",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722546911932206366": {
+     "published": "2026-12-23T17:06:14",
+     "caption_prefix": "Not on tour. Not playing five days a week. When there's a tee time, it gets your full attention. That's a",
+     "views": 186,
+     "likes": 11,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722546911932206366",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722516236021599518": {
+     "published": "2026-12-23T15:07:22",
+     "caption_prefix": "Most of us don't have a pre-round routine. We have a parking lot scramble. Shoes, balls, tee time, cold",
+     "views": 103,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722516236021599518",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722298535076433182": {
+     "published": "2026-12-23T01:02:20",
+     "caption_prefix": "KYVO is being built around the pre-round, for golfers first. DM me CLUBHOUSE to get on the list before",
+     "views": 218,
+     "likes": 11,
+     "comments": 1,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722298535076433182",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722268147914427678": {
+     "published": "2026-12-22T23:04:23",
+     "caption_prefix": "Golf is a different kind of day than the gym. Four-plus hours, a lot of standing and a lot of thinking.",
+     "views": 138,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722268147914427678",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722237035313941773": {
+     "published": "2026-12-22T21:03:45",
+     "caption_prefix": "The parking lot recap after a round might be the best part of golf. Who in your group keeps it going the",
+     "views": 239,
+     "likes": 15,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722237035313941773",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722175182579748127": {
+     "published": "2026-12-22T17:03:39",
+     "caption_prefix": "Pre-round routine: coffee and a prayer. Maybe a granola bar if the gas station cooperates. What's actually in",
+     "views": 134,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722175182579748127",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7722145261677595935": {
+     "published": "2026-12-22T15:07:50",
+     "caption_prefix": "Not the range regular. Not the member-guest regular. The golfer with a job, a family and a public-course tee",
+     "views": 590,
+     "likes": 28,
+     "comments": 1,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7722145261677595935",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721927861199703326": {
+     "published": "2026-12-22T01:03:51",
+     "caption_prefix": "For years my golf pre-round was whatever was closest. Better than nothing isn't the same as made for golf. DM",
+     "views": 150,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721927861199703326",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721897192981531935": {
+     "published": "2026-12-21T23:04:49",
+     "caption_prefix": "Tuesday: check the forecast. Thursday: clean the clubs. Friday: lay out the clothes. What's on your list",
+     "views": 315,
+     "likes": 11,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721897192981531935",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721865758350904606": {
+     "published": "2026-12-21T21:02:52",
+     "caption_prefix": "Silent for four days. Then \"who's in Saturday\" and it's forty messages deep. Tag the one who always starts",
+     "views": 91,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721865758350904606",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721806618609880350": {
+     "published": "2026-12-21T17:13:24",
+     "caption_prefix": "Serious Casual Golfers only. You play when life allows and care every time you do. Follow if you just felt",
+     "views": 295,
+     "likes": 22,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721806618609880350",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721774851047902495": {
+     "published": "2026-12-21T15:10:08",
+     "caption_prefix": "The swing gets all the blame. The rushed morning and the skipped warm-up never get questioned. #golf #golftok",
+     "views": 120,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721774851047902495",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721556722673913118": {
+     "published": "2026-12-21T01:03:39",
+     "caption_prefix": "A rough finish doesn't make you a bad golfer. Most of us show up to the course straight from a long week.",
+     "views": 216,
+     "likes": 8,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721556722673913118",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721525432817880351": {
+     "published": "2026-12-20T23:02:11",
+     "caption_prefix": "Same club, same swing thought, different result. Which hole do you stop trusting the tee shot? #golf #golftok",
+     "views": 198,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721525432817880351",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721494691744599327": {
+     "published": "2026-12-20T21:02:58",
+     "caption_prefix": "Every group has a two-putt rule. Every group argues about it on the first short one that matters. What's the",
+     "views": 143,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721494691744599327",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721433984655166733": {
+     "published": "2026-12-20T17:07:23",
+     "caption_prefix": "What I'm actually building toward. It's bigger than a gummy. DM me CLUBHOUSE to be part of it before launch.",
+     "views": 109,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721433984655166733",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721402746049547551": {
+     "published": "2026-12-20T15:06:17",
+     "caption_prefix": "Most golfers have a warm-up. Very few have a routine for the time between the car and the first tee. What's",
+     "views": 379,
+     "likes": 22,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721402746049547551",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721185507773926686": {
+     "published": "2026-12-20T01:03:16",
+     "caption_prefix": "Three things I refuse to build into KYVO. Knowing what it won't be is how I decide what it will be. DM me",
+     "views": 158,
+     "likes": 3,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721185507773926686",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721154797537119518": {
+     "published": "2026-12-19T23:04:03",
+     "caption_prefix": "You check the forecast five days out and clean your grooves the night before. \"Casual golfer\" never quite",
+     "views": 385,
+     "likes": 22,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721154797537119518",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721123882899361055": {
+     "published": "2026-12-19T21:04:09",
+     "caption_prefix": "Somewhere around hole 14, every golfer runs the audit. What did I eat, how did I sleep, why did I skip the",
+     "views": 164,
+     "likes": 5,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721123882899361055",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721062760771079454": {
+     "published": "2026-12-19T17:07:04",
+     "caption_prefix": "The 10 minutes before the first tee usually get left to chance. That's what I'm building KYVO around. DM me",
+     "views": 136,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721062760771079454",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7721032257615547679": {
+     "published": "2026-12-19T15:08:46",
+     "caption_prefix": "A round is four-plus hours of walking, waiting and deciding. Most of us get ready for it in four minutes.",
+     "views": 127,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7721032257615547679",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720814670545767693": {
+     "published": "2026-12-19T01:04:08",
+     "caption_prefix": "Sometimes it isn't your swing. A rushed morning and no real pre-round routine count too. #golf #golftok",
+     "views": 185,
+     "likes": 8,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720814670545767693",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720783972774497566": {
+     "published": "2026-12-18T23:05:02",
+     "caption_prefix": "Three rules for Serious Casual Golfers. Watch to the end and tell me which one you'd add. #golf #golftok",
+     "views": 1328,
+     "likes": 46,
+     "comments": 3,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720783972774497566",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720752788996623646": {
+     "published": "2026-12-18T21:04:01",
+     "caption_prefix": "Three reasons your scores haven't moved, said with love. Which one is you? #golf #golftok #weekendgolfer",
+     "views": 91,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720752788996623646",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720690966050442526": {
+     "published": "2026-12-18T17:04:19",
+     "caption_prefix": "Every golfer has one equipment story they're still not over. This is mine. What's yours? #golf #golftok",
+     "views": 94,
+     "likes": 1,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720690966050442526",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720660418213039391": {
+     "published": "2026-12-18T15:05:59",
+     "caption_prefix": "Are you a Serious Casual Golfer? You take the round seriously and fit it around a real life. That's the whole",
+     "views": 93,
+     "likes": 2,
+     "comments": 1,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720660418213039391",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720443501879561502": {
+     "published": "2026-12-18T01:03:57",
+     "caption_prefix": "The calendar says you barely play. The amount you think about one round says otherwise. #golf #golftok",
+     "views": 262,
+     "likes": 10,
+     "comments": 1,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720443501879561502",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720413041480830222": {
+     "published": "2026-12-17T23:05:46",
+     "caption_prefix": "Your handicap is the least interesting thing about you. The early tee time and the three-putt you still think",
+     "views": 339,
+     "likes": 12,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720413041480830222",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720381575665290526": {
+     "published": "2026-12-17T21:03:34",
+     "caption_prefix": "Other priorities come first now. You still care how you play. Both can be true. #golf #golftok #weekendgolfer",
+     "views": 93,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720381575665290526",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720320813244615966": {
+     "published": "2026-12-17T17:07:47",
+     "caption_prefix": "I said Saturday's round starts on Tuesday. You said I was wrong. Two weeks out, four weeks out. How early",
+     "views": 255,
+     "likes": 13,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720320813244615966",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720289552862137613": {
+     "published": "2026-12-17T15:06:29",
+     "caption_prefix": "You don't have to be a pro to take golf seriously. Honest count: how many rounds a month do you actually get?",
+     "views": 269,
+     "likes": 5,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720289552862137613",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720072547915615519": {
+     "published": "2026-12-17T01:04:23",
+     "caption_prefix": "Between work, family and everything else, you still got a tee time on the books. Why not show up ready for",
+     "views": 242,
+     "likes": 6,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720072547915615519",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720041448359398687": {
+     "published": "2026-12-16T23:03:46",
+     "caption_prefix": "Why KYVO is two gummies, not one. Energy and Focus are being developed separately so the caffeine is your",
+     "views": 142,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720041448359398687",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7720010874458492191": {
+     "published": "2026-12-16T21:05:09",
+     "caption_prefix": "You made time for the round. That's the hard part. Showing up ready for it is the rest. Follow if a round is",
+     "views": 160,
+     "likes": 2,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7720010874458492191",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7719950623117937951": {
+     "published": "2026-12-16T17:11:18",
+     "caption_prefix": "Golf isn't my job. I still care how I play. That's why I'm building KYVO. DM me CLUBHOUSE if that's you too.",
+     "views": 150,
+     "likes": 0,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7719950623117937951",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.tiktok.com/@kyvoperformance/video/7719918960828878111": {
+     "published": "2026-12-16T15:08:29",
+     "caption_prefix": "Out of the car, shoes on, bag on the cart, first tee. Whatever you take before golf has to fit that window.",
+     "views": 420,
+     "likes": 13,
+     "comments": 0,
+     "url": "https://www.tiktok.com/@kyvoperformance/video/7719918960828878111",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     }
    }
   },
@@ -2564,32 +3539,87 @@
      "posts": 10
     },
     "2026-12-11": {
-     "followers": 1599,
-     "views": 1444,
+     "followers": 1597,
+     "views": 1447,
      "posts": 9
     },
     "2026-12-12": {
-     "followers": 1597,
-     "views": 924,
+     "followers": 1596,
+     "views": 936,
      "posts": 5
     },
     "2026-12-13": {
      "followers": 1596,
-     "views": 909,
+     "views": 912,
      "posts": 5
     },
     "2026-12-14": {
-     "followers": 1596,
+     "followers": 1595,
      "views": 1418,
      "posts": 7
     },
     "2026-12-15": {
      "posts": 20,
-     "followers": 1595,
+     "followers": 1594,
      "views": 1349
     },
     "2026-12-16": {
-     "posts": 2
+     "posts": 16,
+     "followers": 1593,
+     "views": 1228
+    },
+    "2026-12-17": {
+     "followers": 1593,
+     "views": 1251,
+     "posts": 14
+    },
+    "2026-12-18": {
+     "followers": 1593,
+     "views": 819,
+     "posts": 12
+    },
+    "2026-12-19": {
+     "followers": 1593,
+     "views": 65
+    },
+    "2026-12-20": {
+     "followers": 1593,
+     "views": 35
+    },
+    "2026-12-21": {
+     "followers": 1593,
+     "views": 647,
+     "posts": 4
+    },
+    "2026-12-22": {
+     "followers": 1594,
+     "views": 1421,
+     "posts": 9
+    },
+    "2026-12-23": {
+     "followers": 1594,
+     "views": 1020,
+     "posts": 6
+    },
+    "2026-12-24": {
+     "followers": 1594,
+     "views": 17
+    },
+    "2026-12-25": {
+     "followers": 1594,
+     "views": 12
+    },
+    "2026-12-26": {
+     "followers": 1594,
+     "views": 11
+    },
+    "2026-12-27": {
+     "followers": 1594,
+     "views": 10
+    },
+    "2026-12-28": {
+     "followers": 1594,
+     "views": 5
     }
    },
    "posts": {
@@ -3248,7 +4278,7 @@
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/2261337917820400/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1795973608151736/": {
      "published": "2026-12-15T15:32:29",
@@ -3257,16 +4287,16 @@
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1795973608151736/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1513945287315265/": {
      "published": "2026-12-15T15:30:59",
      "caption_prefix": "When I think about KYVO, I think about an open trunk. Straight from work. Changing in the parking lot.",
-     "views": 198,
+     "views": 199,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1513945287315265/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1655565805555654/": {
      "published": "2026-12-15T05:03:50",
@@ -3275,7 +4305,7 @@
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1655565805555654/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/3684816528354531/": {
      "published": "2026-12-15T01:02:48",
@@ -3284,7 +4314,7 @@
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/3684816528354531/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1197912746023170/": {
      "published": "2026-12-14T23:03:05",
@@ -3379,20 +4409,20 @@
     "https://www.facebook.com/reel/2275438863012494/": {
      "published": "2026-12-16T15:32:59",
      "caption_prefix": "Nobody wants to decode a supplement label in a golf course parking lot. You came from work. You're unloading",
-     "views": 74,
+     "views": 189,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/2275438863012494/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1462114549240025/": {
      "published": "2026-12-16T15:31:34",
      "caption_prefix": "Nobody wants to decode a supplement label in a golf course parking lot. You came from work. You're unloading",
-     "views": 44,
+     "views": 89,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1462114549240025/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1863860088082052/": {
      "published": "2026-12-15T22:46:01",
@@ -3401,34 +4431,34 @@
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1863860088082052/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1545871400733314/": {
      "published": "2026-12-15T22:45:23",
      "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
-     "views": 3,
+     "views": 4,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1545871400733314/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1839503148177591/": {
      "published": "2026-12-15T22:16:01",
      "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members see every decision first, and the founding member offer is",
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1839503148177591/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1914812799933987/": {
      "published": "2026-12-15T22:15:24",
      "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members see every decision first, and the founding member offer is",
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1914812799933987/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1970040377707779/": {
      "published": "2026-12-15T21:46:17",
@@ -3437,7 +4467,7 @@
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1970040377707779/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1152040731017353/": {
      "published": "2026-12-15T21:45:24",
@@ -3446,7 +4476,7 @@
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1152040731017353/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1178914707983432/": {
      "published": "2026-12-15T21:16:21",
@@ -3455,7 +4485,7 @@
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1178914707983432/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1073111412468169/": {
      "published": "2026-12-15T21:15:27",
@@ -3464,43 +4494,529 @@
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1073111412468169/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/2086551208729241/": {
      "published": "2026-12-15T20:46:19",
      "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/2086551208729241/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/3017536171930244/": {
      "published": "2026-12-15T20:45:26",
      "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
-     "views": 226,
+     "views": 227,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/3017536171930244/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/1848007109662291/": {
      "published": "2026-12-15T20:33:00",
      "caption_prefix": "No time for the range all week. Somehow you've still taken 40 practice swings. No club. Just working on",
-     "views": 211,
+     "views": 212,
      "likes": 0,
      "comments": null,
      "url": "https://www.facebook.com/reel/1848007109662291/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     },
     "https://www.facebook.com/reel/2269401150285523/": {
      "published": "2026-12-15T20:30:44",
      "caption_prefix": "No time for the range all week. Somehow you've still taken 40 practice swings. No club. Just working on",
-     "views": 191,
+     "views": 193,
      "likes": 3,
      "comments": null,
      "url": "https://www.facebook.com/reel/2269401150285523/",
-     "fetched_at": "2026-12-16T19:12:00-05:00"
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1858244475075672/": {
+     "published": "2026-12-23T20:31:54",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 275,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1858244475075672/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1206086311869438/": {
+     "published": "2026-12-23T20:30:41",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 226,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1206086311869438/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1464584708715399/": {
+     "published": "2026-12-23T20:05:40",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 213,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1464584708715399/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1825320596260469/": {
+     "published": "2026-12-23T20:04:31",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 212,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1825320596260469/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1691020766392538/": {
+     "published": "2026-12-22T21:32:42",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 5,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1691020766392538/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1198900863073004/": {
+     "published": "2026-12-22T21:31:11",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 6,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1198900863073004/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1502856381800981/": {
+     "published": "2026-12-22T21:04:44",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 216,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1502856381800981/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/2299895430957283/": {
+     "published": "2026-12-22T21:03:14",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 228,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/2299895430957283/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1590270100829855/": {
+     "published": "2026-12-22T20:31:50",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 211,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1590270100829855/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1048445948304667/": {
+     "published": "2026-12-22T20:30:37",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 265,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1048445948304667/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1765898178281467/": {
+     "published": "2026-12-22T20:08:30",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 186,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1765898178281467/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/946236571816524/": {
+     "published": "2026-12-22T20:06:12",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 242,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/946236571816524/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1820013222409954/": {
+     "published": "2026-12-21T21:33:01",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 296,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1820013222409954/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/2663112690826548/": {
+     "published": "2026-12-21T21:30:57",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 253,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/2663112690826548/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/3090660327999356/": {
+     "published": "2026-12-21T21:06:08",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 13,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/3090660327999356/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/4657810447697471/": {
+     "published": "2026-12-21T21:04:53",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 65,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/4657810447697471/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/4763367790558678/": {
+     "published": "2026-12-18T22:06:02",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 7,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/4763367790558678/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1025579147274164/": {
+     "published": "2026-12-18T22:04:54",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 4,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1025579147274164/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1792747588470125/": {
+     "published": "2026-12-18T21:32:21",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 2,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1792747588470125/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1484153100505532/": {
+     "published": "2026-12-18T21:30:56",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 2,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1484153100505532/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1527348002640691/": {
+     "published": "2026-12-18T21:03:48",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 2,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1527348002640691/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/2691419951293221/": {
+     "published": "2026-12-18T21:02:27",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 1,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/2691419951293221/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1952300779268981/": {
+     "published": "2026-12-18T20:32:26",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 19,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1952300779268981/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1009817351776040/": {
+     "published": "2026-12-18T20:30:38",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 257,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1009817351776040/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1176609038183669/": {
+     "published": "2026-12-18T20:07:31",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 58,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1176609038183669/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1845555763348880/": {
+     "published": "2026-12-18T20:06:22",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 233,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1845555763348880/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1117586057990546/": {
+     "published": "2026-12-18T19:45:23",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 7,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1117586057990546/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1851641325877126/": {
+     "published": "2026-12-18T19:43:44",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 196,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1851641325877126/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1175962625134048/": {
+     "published": "2026-12-17T22:05:25",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 6,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1175962625134048/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1374260181397363/": {
+     "published": "2026-12-17T22:04:11",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 4,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1374260181397363/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/30363936503198703/": {
+     "published": "2026-12-17T21:32:03",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 3,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/30363936503198703/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1876819186969893/": {
+     "published": "2026-12-17T21:30:35",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 3,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1876819186969893/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1168684276149958/": {
+     "published": "2026-12-17T21:06:57",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 1,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1168684276149958/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1378887297596531/": {
+     "published": "2026-12-17T21:04:46",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 2,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1378887297596531/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/30397693616499573/": {
+     "published": "2026-12-17T20:33:26",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 4,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/30397693616499573/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/3741103412712610/": {
+     "published": "2026-12-17T20:31:14",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 3,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/3741103412712610/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1467883671639022/": {
+     "published": "2026-12-17T20:05:35",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 199,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1467883671639022/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1179722731234895/": {
+     "published": "2026-12-17T20:05:29",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 271,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1179722731234895/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1161920106687513/": {
+     "published": "2026-12-17T20:04:10",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 288,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1161920106687513/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1002300685950282/": {
+     "published": "2026-12-17T20:04:08",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 1,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1002300685950282/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1488323543414385/": {
+     "published": "2026-12-17T15:32:33",
+     "caption_prefix": "I'm building KYVO in public, one decision at a time. Clubhouse members see the decisions first and get a say",
+     "views": 191,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1488323543414385/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1107179719022914/": {
+     "published": "2026-12-17T15:31:01",
+     "caption_prefix": "I'm building KYVO in public, one decision at a time. Clubhouse members see the decisions first and get a say",
+     "views": 186,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1107179719022914/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1504501931637684/": {
+     "published": "2026-12-16T22:04:51",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 6,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1504501931637684/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1504221438492226/": {
+     "published": "2026-12-16T22:03:27",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 4,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1504221438492226/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/2156612381662846/": {
+     "published": "2026-12-16T21:32:40",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 1,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/2156612381662846/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/4736384510011559/": {
+     "published": "2026-12-16T21:30:58",
+     "caption_prefix": "The first run is small. Comment CLUBHOUSE to get first shot at it.",
+     "views": 2,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/4736384510011559/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1154190937524050/": {
+     "published": "2026-12-16T21:04:55",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 1,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1154190937524050/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1204171925622913/": {
+     "published": "2026-12-16T21:03:16",
+     "caption_prefix": "Comment CLUBHOUSE if you want a say in what KYVO makes. Founding members get first shot at it.",
+     "views": 4,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1204171925622913/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1192565103332265/": {
+     "published": "2026-12-16T20:32:36",
+     "caption_prefix": "A casual round has never felt casual to you. It doesn't to me either. That's why I'm building KYVO. Comment",
+     "views": 3,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1192565103332265/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1921144985535576/": {
+     "published": "2026-12-16T20:32:04",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 3,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1921144985535576/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1139151848924238/": {
+     "published": "2026-12-16T20:30:50",
+     "caption_prefix": "A casual round has never felt casual to you. It doesn't to me either. That's why I'm building KYVO. Comment",
+     "views": 224,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1139151848924238/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/4606044432944890/": {
+     "published": "2026-12-16T20:30:41",
+     "caption_prefix": "Comment CLUBHOUSE to get in before launch. Members already picked the flavors, and the founding member offer",
+     "views": 208,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/4606044432944890/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1152303550734621/": {
+     "published": "2026-12-16T20:06:07",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 213,
+     "likes": 0,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1152303550734621/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
+    },
+    "https://www.facebook.com/reel/1412450647440974/": {
+     "published": "2026-12-16T20:04:12",
+     "caption_prefix": "Comment CLUBHOUSE to get first shot at the founding member offer, and a vote on what goes in it.",
+     "views": 218,
+     "likes": 1,
+     "comments": null,
+     "url": "https://www.facebook.com/reel/1412450647440974/",
+     "fetched_at": "2026-12-29T07:16:00-05:00"
     }
    }
   }
